@@ -1,1408 +1,265 @@
 <!doctype html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>Renan Alves de Oliveira | CV</title>
-        <meta
-            name="description"
-            content="Ph.D. astrophysicist and software engineer. I build and operate production pipelines for satellite imagery, geospatial machine learning and scientific data."
-        />
-        <meta name="author" content="Renan Alves de Oliveira" />
-        <link rel="canonical" href="https://oliveirara.github.io/cv/" />
-        <meta name="theme-color" content="#000000" />
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Renan Alves de Oliveira — AI &amp; Software Engineer | Production Data &amp; AI Systems | Ph.D. in Astrophysics</title>
+<meta name="description" content="AI and Software Engineer with a Ph.D. in Astrophysics. I started out building computational models for astronomical data; today I design, build, and ship…">
+<meta name="author" content="Renan Alves de Oliveira">
+<link rel="canonical" href="https://oliveirara.github.io/cv/">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#141413">
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="Renan Alves de Oliveira">
+<meta property="og:title" content="Renan Alves de Oliveira — AI &amp; Software Engineer | Production Data &amp; AI Systems | Ph.D. in Astrophysics">
+<meta property="og:description" content="AI and Software Engineer with a Ph.D. in Astrophysics. I started out building computational models for astronomical data; today I design, build, and ship…">
+<meta property="og:url" content="https://oliveirara.github.io/cv/">
+<meta property="og:image" content="https://oliveirara.github.io/cv/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Renan Alves de Oliveira — AI &amp; Software Engineer | Production Data &amp; AI Systems | Ph.D. in Astrophysics">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/cv/favicon.ico" sizes="48x48">
+<link rel="icon" href="/cv/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="/cv/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/cv/apple-touch-icon.png">
+<link rel="stylesheet" href="/styles.css">
+<script>
+  try {
+    var t = localStorage.getItem('theme');
+    if (t) document.documentElement.dataset.theme = t;
+    if (t === 'light') document.querySelector('meta[name=theme-color]').content = '#fbfaf7';
+  } catch (e) {}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Renan Alves de Oliveira",
+  "url": "https://oliveirara.github.io/cv/",
+  "email": "fisica.renan@gmail.com",
+  "jobTitle": "AI Developer Specialist",
+  "worksFor": {
+    "@type": "Organization",
+    "name": "BemAgro S.A."
+  },
+  "alumniOf": [
+    "Universidade Federal do Espírito Santo",
+    "Universidade Estadual de Londrina"
+  ],
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Maringá",
+    "addressRegion": "PR",
+    "addressCountry": "BR"
+  },
+  "sameAs": [
+    "https://www.linkedin.com/in/oliveirara/",
+    "https://github.com/oliveirara",
+    "https://orcid.org/0000-0002-0200-3833",
+    "https://scholar.google.com/citations?user=WsKXAeQAAAAJ",
+    "https://ui.adsabs.harvard.edu/search/q=orcid%3A0000-0002-0200-3833&sort=date%20desc",
+    "https://inspirehep.net/authors/1708827",
+    "http://lattes.cnpq.br/1895596998416086"
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <img class="photo" src="/assets/photo.webp" alt="Renan Alves de Oliveira" width="128" height="128">
+  <div>
+    <h1>Renan Alves de Oliveira</h1>
+    <p class="subtitle">AI &amp; Software Engineer | Production Data &amp; AI Systems | Ph.D. in Astrophysics</p>
+    <ul class="contact"><li>Maringá, Paraná, Brazil</li><li><a href="mailto:fisica.renan@gmail.com">fisica.renan@gmail.com</a></li><li><a href="https://www.linkedin.com/in/oliveirara/">LinkedIn</a></li><li><a href="https://github.com/oliveirara">GitHub</a></li></ul>
+  </div>
+</header>
+<nav class="topnav" aria-label="Sections of this site">
+  <div class="tabs"><a href="./" aria-current="page">Industry</a> <a href="research/">Research</a></div>
+  <div class="actions"><a class="button" href="/cv/CV.pdf">Resume (PDF)</a> <a class="button" href="/cv/CV.md">Markdown</a> <button class="theme-toggle" type="button" hidden>Light theme</button></div>
+</nav>
+<main id="main">
+<section id="about" aria-labelledby="about-title">
+<h2 id="about-title">Summary</h2>
+<p>AI and Software Engineer with a Ph.D. in Astrophysics. I started out building computational models for astronomical data; today I design, build, and ship production data and AI systems on AWS, OCI, Azure, and GCP, from ETL/ELT pipelines and large-scale inference to computer vision models, multi-agent LLM systems, APIs, and web front ends. Recent work includes a satellite weed-mapping pipeline serving 1,100+ farms and fitness metrics shipped to millions of Samsung Galaxy Watch users. I work with everyone from engineers to C-level executives, and with Sales and Customer Success from scoping through deployment.</p>
+</section>
 
-        <!-- Open Graph / LinkedIn / WhatsApp -->
-        <meta property="og:type" content="website" />
-        <meta property="og:site_name" content="Renan Alves de Oliveira" />
-        <meta property="og:title" content="Renan Alves de Oliveira | AI &amp; MLOps Engineer" />
-        <meta
-            property="og:description"
-            content="Ph.D. astrophysicist and software engineer. I build and operate production pipelines for satellite imagery, geospatial machine learning and scientific data."
-        />
-        <meta property="og:url" content="https://oliveirara.github.io/cv/" />
-        <meta property="og:locale" content="en_US" />
-        <meta property="og:image" content="https://oliveirara.github.io/cv/og-image.jpg" />
-        <meta
-            property="og:image:secure_url"
-            content="https://oliveirara.github.io/cv/og-image.jpg"
-        />
-        <meta property="og:image:type" content="image/jpeg" />
-        <meta property="og:image:width" content="1200" />
-        <meta property="og:image:height" content="630" />
-        <meta
-            property="og:image:alt"
-            content="Renan Alves de Oliveira, AI and MLOps Engineer, Ph.D. in Astrophysics"
-        />
+<section id="experience" aria-labelledby="experience-title">
+<h2 id="experience-title">Experience</h2>
+<article class="entry">
+  <div class="entry-head"><h3>AI Developer Specialist</h3><p class="date">Mar 2026 – Present</p></div>
+  <p class="org">BemAgro S.A., Ribeirão Preto, SP (Remote)</p>
+  <ul>
+    <li>Built and operated the production satellite weed-mapping pipeline (Sentinel-2 ingestion from STAC catalogs, cloud masking, super-resolution, per-field weed-pressure maps) powering the client-facing product on ephemeral Oracle Cloud (OCI) VMs, serving 1,100+ farms across ~5,200 runs in a single production week (peak of 270 concurrent VMs) and 13,100+ successful runs.</li>
+    <li>Developed the weed-mapping model from its first version (CNN) to its replacement by a fine-tuned Vision Transformer foundation model, validated against drone ground truth with cross-validation and bootstrap 95% CIs: +37% weed-patch IoU, −27% missed heavily infested fields, and nearly 2× more infested fields estimated with lower error.</li>
+    <li>Developed a computer vision pipeline processing multispectral drone and satellite imagery (NDVI, SAVI, EVI, among others) for automated crop health assessment and precision recommendations.</li>
+    <li>Accelerated CPU inference 2.8× (bf16, ≤0.36 pp drift) with memory-budgeted processing to fit large farms on 8 GB VMs. Hardened reliability with automatic failover between satellite data providers and a structured retryable/non-retryable error taxonomy.</li>
+    <li>Implemented end-to-end run_id tracing across scheduler, VM, and pipeline with per-step latency and peak-RAM profiling; established a model registry with GitHub Actions model promotion workflows, MLflow tracking, and 770+ pytest tests.</li>
+    <li>Integrated the pipeline with the company's geospatial platform (FastAPI, Celery, PostgreSQL/PostGIS): scheduled acquisitions, ingestion APIs, and parallel bucket uploads with idempotent retries.</li>
+    <li>Provisioned and operated compute across OCI, Azure, and GCP.</li>
+    <li>Partnered with Sales, Customer Success, and external clients to define product and UI improvements; presented statistical model diagnostics and roadmaps directly to the CEO.</li>
+    <li>Accelerated engineering delivery with AI coding tools (Claude Code, Codex, Antigravity, Kiro), backed by rigorous code review and automated testing.</li>
+  </ul>
+</article>
+<article class="entry">
+  <div class="entry-head"><h3>AI Specialist</h3><p class="date">Jan 2025 – Jan 2026</p></div>
+  <p class="org">Turing (formerly Psyche Aerospace), Campinas, SP</p>
+  <ul>
+    <li>Architected and deployed production multi-agent systems on AWS managing 200+ specialized agents and 1,000+ API integrations (LangChain, LlamaIndex, n8n, WSO2) with RAG, web search, and third-party services to automate complex back-office workflows at scale.</li>
+    <li>Deployed a scalable multi-tenant FastAPI service on Kubernetes (AWS EKS), serving multiple client workloads from a unified service.</li>
+    <li>Built an automated image analysis and environmental recovery reporting pipeline for an enterprise client using the Anthropic Claude API and OpenAI API, converting raw imagery into structured, domain-specific reports.</li>
+    <li>Created and deployed APIs for Robotic Process Automation (RPA) integrating GUI applications and LLMs.</li>
+    <li>Implemented a high-performance RAG system using GPU-accelerated FAISS (flat index) over 3M+ documents, achieving 95–100% recall with low latency for hallucination detection and real-time information retrieval.</li>
+    <li>Built AWS infrastructure (EC2, SageMaker, Bedrock, EKS) to automate data collection and fine-tuning of Microsoft Phi-4 on a large-scale agricultural corpus, delivering a domain-specific LLM for agribusiness.</li>
+  </ul>
+</article>
+<article class="entry">
+  <div class="entry-head"><h3>Samsung Electronics (Samsung R&amp;D Institute Brazil)</h3><p class="date">Aug 2022 – Dec 2024</p></div>
+  <p class="org">Campinas, SP</p>
+  <div class="role">
+    <div class="entry-head"><h4>Project Leader</h4><p class="date">Sep 2023 – Dec 2024</p></div>
+    <ul>
+      <li>Led end-to-end development of advanced fitness metrics for Samsung Galaxy Watch (VO2max/%VO2max, AT/AnT detection, HRmax estimation), coordinating a 12-person cross-functional team to ship features to millions of active users on schedule.</li>
+      <li>Coordinated sensor data integration (heart rate, accelerometer, GPS) and algorithm validation with research teams.</li>
+      <li>Co-inventor of a patent application (WO2026073326A1) for estimating calorie sources (carbohydrate, fat, protein), stamina, training load, and recovery time from smartwatch and body-composition (BIA) data, using ML models of respiratory exchange ratio and energy expenditure trained on metabolic-cart data from 532 participants.</li>
+      <li>Gave regular milestone and model-evolution presentations to internal clients and leadership, with technical and business documentation aligning R&amp;D progress with company goals.</li>
+    </ul>
+  </div>
+  <div class="role">
+    <div class="entry-head"><h4>Data Engineer Sr</h4><p class="date">Aug 2022 – Dec 2024</p></div>
+    <ul>
+      <li>Built automated ETL pipelines (Python/Pandas, PostgreSQL) for processing time-series health metrics (HR, speed, VO2/VCO2), improving model training efficiency and reducing manual preprocessing time.</li>
+      <li>Implemented an automated data quality and validation framework in CI/CD (GitHub Actions), reducing production data errors and ensuring cross-environment integrity.</li>
+      <li>Redesigned data ingestion and storage architecture (MinIO S3-compatible object storage, PostgreSQL), accelerating data retrieval and enabling real-time time-series monitoring dashboards in Microsoft Power BI.</li>
+    </ul>
+  </div>
+</article>
+<article class="entry">
+  <div class="entry-head"><h3>Researcher (Ph.D.)</h3><p class="date">Aug 2018 – Apr 2024</p></div>
+  <p class="org">Universidade Federal do Espírito Santo (UFES) &amp; CBPF, Vitória, ES</p>
+  <ul>
+    <li>Built a consolidated compilation of 30,000+ strong gravitational lensing systems from 50+ literature catalogs ahead of the Rubin Observatory, cross-matched with redshifts and velocity dispersions, and used it to test General Relativity: combined with previous samples, it gives the most stringent constraint on the PPN parameter γ.</li>
+    <li>Built a static-site data platform for the 30k-system catalog: a Python ETL that reads from an S3-compatible object store and writes sharded JSON, a React/TypeScript front end with client-side search (first version in Streamlit), and CI/CD on GitHub Actions; cut the initial data load from 125 MB to 6 MB.</li>
+    <li>Selected targets and prepared imaging cutouts, finding charts, and visibility plots for spectroscopic follow-up proposals (Gemini, SOAR, CASLEO, SIFS) with collaborators in Brazil, Argentina, and the US.</li>
+    <li>Generated image cutouts for the catalog in seven wide-field surveys (CFHTLenS, CS82, RCSLenS, KiDS, HSC, DES, DESI Legacy) and cross-matched it with photometric and spectroscopic catalogs (e.g., SDSS, LAMOST).</li>
+    <li>Administered the research group's HPC cluster on Enterprise Linux (CentOS) from 2019; optimized computational workflows with Cython, Numba, and parallelization, and mentored students in Python and Unix/Shell.</li>
+  </ul>
+</article>
+<article class="entry">
+  <div class="entry-head"><h3>Visiting Researcher (Ph.D. Sandwich, CAPES-PDSE)</h3><p class="date">Nov 2019 – Mar 2020</p></div>
+  <p class="org">Flatiron Institute, Center for Computational Astrophysics, New York, NY</p>
+  <ul>
+    <li>Developed a neural emulator (V-Net, PyTorch) that maps fast linear predictions to fully non-linear N-body simulations (Quijote), more accurate than state-of-the-art approximate methods (COLA) and generalizing to unseen cosmologies; accepted at the NeurIPS 2020 Machine Learning and the Physical Sciences workshop.</li>
+    <li>Contributed to a field-level emulator with StyleGAN-style conditioning on cosmological parameters (ApJ 2023, 90+ citations) and to a study of what the network learns about structure formation (PNAS Nexus 2023); continued the collaboration remotely through 2021.</li>
+    <li>Benchmarked model deployment via ONNX to OpenVINO and TensorRT for fast single-GPU inference.</li>
+  </ul>
+</article>
+<article class="entry">
+  <div class="entry-head"><h3>Researcher (M.Sc.)</h3><p class="date">Aug 2016 – Sep 2018</p></div>
+  <p class="org">Universidade Estadual de Londrina (UEL), Londrina, PR</p>
+  <ul>
+    <li>Tested statistical isotropy and Gaussianity of Planck CMB maps at all scales (ℓ up to 1500) with multipole and Fréchet vectors and Pearson's χ² tests, over ~400 GB of Monte Carlo simulations run on SLURM clusters; published in Physics of the Dark Universe (2020).</li>
+    <li>Developed polyMV, a Python/C library that converts spherical harmonic coefficients into multipole vectors, listed in the Astrophysics Source Code Library (ascl:2007.009). Research visit to UFRJ (Nov 2017).</li>
+  </ul>
+</article>
+<article class="entry">
+  <div class="entry-head"><h3>Undergraduate Researcher</h3><p class="date">Mar 2011 – Feb 2016</p></div>
+  <p class="org">Universidade Estadual de Londrina (UEL), Londrina, PR</p>
+  <ul>
+    <li>Research projects in cosmology (unfunded 2011–2013; UEL scholarship 2015–2016): analytical solutions of the Friedmann equations, gravitational torsion, and CMB two-point correlation function and power spectrum.</li>
+  </ul>
+</article>
+<article class="entry">
+  <div class="entry-head"><h3>Junior Researcher (Summer Intern)</h3><p class="date">Jul 2014 – Aug 2014</p></div>
+  <p class="org">Hydrologic Research Center, Del Mar, CA</p>
+  <ul>
+    <li>Ran a sensitivity analysis of the Infinite Slope Model (factor of safety vs. soil type, thickness, and slope) for landslide prediction; the work informed HRC's extension of its landslide prediction system.</li>
+  </ul>
+</article>
+</section>
 
-        <!-- Twitter / X -->
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Renan Alves de Oliveira | AI &amp; MLOps Engineer" />
-        <meta
-            name="twitter:description"
-            content="Ph.D. astrophysicist and software engineer. I build and operate production pipelines for satellite imagery, geospatial machine learning and scientific data."
-        />
-        <meta name="twitter:image" content="https://oliveirara.github.io/cv/og-image.jpg" />
-        <link
-            rel="shortcut icon"
-            type="image/jpg"
-            href="https://avatars.githubusercontent.com/u/12023276?s=400&u=260945f1c5265a0d82cff4a86e5cf1af394bc67c&v=4"
-        />
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-        <link
-            href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500;1,600;1,700;1,800&display=swap"
-            rel="stylesheet"
-        />
-        <link
-            rel="stylesheet"
-            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
-        />
-        <link
-            rel="stylesheet"
-            href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.9.4/academicons.min.css"
-        />
+<section id="projects" aria-labelledby="projects-title">
+<h2 id="projects-title">Open Source &amp; Projects</h2>
+<ul class="dated projects">
+  <li><span><strong>LaStBeRu / slcomp</strong> — Database and web dashboard of 30,000+ strong lensing systems (tables, FITS cutouts, images). <a href="https://cosmoobs.github.io/slcomp">cosmoobs.github.io/slcomp</a></span><span class="date">2022 – 2026</span></li>
+  <li><span><strong>polyMV</strong> — Python/C library converting spherical harmonic coefficients into multipole and Fréchet vectors (ascl:2007.009). <a href="https://github.com/oliveirara/polymv">github.com/oliveirara/polymv</a></span><span class="date">2017 – 2026</span></li>
+  <li><span><strong>trilogy</strong> — Python 3 port and sole maintainer of Dan Coe's tool that converts astronomical FITS images into color images, published on PyPI (v1.1.1); referenced in the original project. <a href="https://github.com/oliveirara/trilogy">github.com/oliveirara/trilogy</a></span><span class="date">2022 – 2026</span></li>
+  <li><span><strong>JWST Lenses</strong> — Interactive multi-band gallery of JWST lensing systems (TypeScript), with a Python pipeline that queries MAST and builds white-balanced RGB composites with trilogy. <a href="https://oliveirara.github.io/jwst-lenses">oliveirara.github.io/jwst-lenses</a></span><span class="date">2025</span></li>
+  <li><span><strong>Skin cancer detection from photographs (Programa Centelha ES, FAPES/FINEP)</strong> — Technical co-founder in a four-person team; developed CNN prototypes (ResNet, EfficientNet) for skin lesion classification; the proposal was selected for funding in the state's innovation program.</span><span class="date">2019 – 2020</span></li>
+</ul>
+</section>
 
-        <!-- MathJax for LaTeX rendering -->
-        <script>
-            MathJax = {
-                tex: {
-                    inlineMath: [
-                        ['$', '$'],
-                        ['\\(', '\\)'],
-                    ],
-                    displayMath: [
-                        ['$$', '$$'],
-                        ['\\[', '\\]'],
-                    ],
-                    processEscapes: true,
-                    processEnvironments: true,
-                },
-                options: {
-                    skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre'],
-                },
-            };
-        </script>
-        <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" async></script>
-    </head>
-    <body>
-        <!-- Animated Background -->
-        <div class="bg-animation">
-            <div class="particle"></div>
-            <div class="particle"></div>
-            <div class="particle"></div>
-            <div class="particle"></div>
-            <div class="particle"></div>
-        </div>
+<section id="skills" aria-labelledby="skills-title">
+<h2 id="skills-title">Technical Skills</h2>
+<dl class="skills">
+  <dt>AI, LLMs &amp; Machine Learning</dt><dd>PyTorch, TensorFlow, Vision Transformers, CNNs, LLM Fine-Tuning (LoRA), Multi-Agent Systems, RAG, FAISS, LangChain, LlamaIndex, n8n, WSO2, Anthropic Claude API, OpenAI API, Google Gemini API, ONNX, OpenVINO, TensorRT, AI-Assisted Development (Claude Code, Codex, Antigravity, Kiro)</dd>
+  <dt>Data Engineering &amp; Platforms</dt><dd>Python, SQL, PostgreSQL/PostGIS, ETL/ELT Pipelines, Pandas, MLflow, DVC, MinIO, RustFS, STAC, Power BI</dd>
+  <dt>Backend, Frontend &amp; Software Engineering</dt><dd>FastAPI, Celery, REST APIs, TypeScript, React, Streamlit, C, Cython, Numba, R, Shell, pytest, Git (GitHub, GitLab)</dd>
+  <dt>Cloud, DevOps &amp; Observability</dt><dd>AWS (ECS, EKS, EC2, SageMaker, Bedrock), OCI, Azure, GCP, Kubernetes, Docker, Terraform, CI/CD (GitHub Actions), Distributed Tracing, Logging &amp; Monitoring, Linux (CentOS/RHEL, Ubuntu), HPC (SLURM)</dd>
+  <dt>Geospatial &amp; Scientific Computing</dt><dd>Earth Observation (Sentinel-2, Landsat, Planet), Multispectral Imagery, Astronomical Surveys (Planck, HST, JWST, SDSS, HSC), Parallel Computing, Bayesian Inference, Monte Carlo, Statistical Testing</dd>
+  <dt>Ways of Working</dt><dd>Agile (Scrum, Kanban), Jira, Confluence, Code Review, Technical Documentation, Mentoring</dd>
+</dl>
+</section>
 
-        <!-- Navigation -->
-        <nav class="navbar glass-effect">
-            <div class="nav-container">
-                <div class="nav-logo">RAdeO</div>
-                <ul class="nav-menu">
-                    <li><a href="#home" class="nav-link">Home</a></li>
-                    <li><a href="#about" class="nav-link">About</a></li>
-                    <li><a href="#experience" class="nav-link">Experience</a></li>
-                    <li><a href="#projects" class="nav-link">Projects</a></li>
-                    <li><a href="#skills" class="nav-link">Skills</a></li>
-                    <li><a href="#education" class="nav-link">Education</a></li>
-                    <li><a href="#publications" class="nav-link">Publications</a></li>
-                    <li><a href="#contact" class="nav-link">Contact</a></li>
-                </ul>
-                <div class="hamburger">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </div>
-            </div>
-        </nav>
+<section id="patents" aria-labelledby="patents-title">
+<h2 id="patents-title">Patents</h2>
+<ul class="refs">
+  <li>Novi Junior, S. L., Baum, F., Beltrame, T., et al. (17 inventors, incl. <strong>Alves de Oliveira, R.</strong>). “Method and system for estimating calorie sources of energy expenditure of a user during physical activities”. <em>Samsung Eletrônica da Amazônia</em>, PCT/BR2024/050454, filed 2024, published 2026 (pending). <a href="https://patents.google.com/patent/WO2026073326A1/en">WO2026073326A1</a></li>
+</ul>
+</section>
 
-        <!-- Hero Section -->
-        <section id="home" class="hero">
-            <div class="hero-content">
-                <div class="hero-text">
-                    <h1 class="glitch" data-text="Renan Alves de Oliveira">
-                        Renan Alves de Oliveira
-                    </h1>
-                    <div class="typing-container">
-                        <p class="subtitle">
-                            <span class="typed-text"></span>
-                            <span class="cursor">&nbsp;</span>
-                        </p>
-                    </div>
-                    <div class="hero-buttons">
-                        <a href="#contact" class="btn btn-primary">Get In Touch</a>
-                        <a href="/cv/CV.pdf?v=20260829" class="btn btn-secondary" target="_blank"
-                            ><i class="fas fa-file-pdf"></i> Download CV (PDF)</a
-                        >
-                        <a href="/cv/CV.md" class="btn btn-secondary" target="_blank"
-                            ><i class="fas fa-file-alt"></i> View CV (MD)</a
-                        >
-                    </div>
-                </div>
-            </div>
-            <div class="scroll-indicator">
-                <div class="mouse"></div>
-            </div>
-        </section>
+<section id="education" aria-labelledby="education-title">
+<h2 id="education-title">Education</h2>
+<article class="entry">
+  <div class="entry-head"><h3>Ph.D. in Astrophysics, Cosmology and Gravitation</h3><p class="date">Aug 2018 – Apr 2024</p></div>
+  <p class="org">Universidade Federal do Espírito Santo (UFES), Vitória, ES</p>
+</article>
+<article class="entry">
+  <div class="entry-head"><h3>M.Sc. in Physics</h3><p class="date">Aug 2016 – Sep 2018</p></div>
+  <p class="org">Universidade Estadual de Londrina (UEL), Londrina, PR</p>
+</article>
+<article class="entry">
+  <div class="entry-head"><h3>Exchange Student, Applied Physics (Science without Borders)</h3><p class="date">Jul 2013 – May 2014</p></div>
+  <p class="org">California State University San Marcos (CSUSM), San Marcos, CA</p>
+</article>
+<article class="entry">
+  <div class="entry-head"><h3>B.Sc. in Physics</h3><p class="date">Mar 2010 – Mar 2016</p></div>
+  <p class="org">Universidade Estadual de Londrina (UEL), Londrina, PR</p>
+</article>
+</section>
 
-        <!-- About Section -->
-        <section id="about" class="section">
-            <div class="container">
-                <h2 class="section-title">About Me</h2>
-                <div class="about-content glass-card">
-                    <div class="about-grid">
-                        <div class="about-text">
-                            <p class="lead">
-                                I enjoy solving complex problems, whether analyzing data from the
-                                cosmos or simply coding a solution to a problem.
-                            </p>
-                            <p>
-                                My strong foundation in physics and computational modeling has
-                                enabled me to transform raw data into value. My expertise ranges
-                                from developing robust ETL/ELT data pipelines to deploying AI models
-                                for specific domains: astrophysics, fitness metrics, LLMs, and
-                                geospatial analysis.
-                            </p>
-                        </div>
-                        <div class="about-info">
-                            <div class="photo-gallery">
-                                <div class="photo-item">
-                                    <img
-                                        src="assets/images/photos/20240421_065740.webp"
-                                        alt="Renan Alves de Oliveira"
-                                        loading="lazy"
-                                        width="800"
-                                        height="800"
-                                    />
-                                </div>
-                                <div class="photo-item">
-                                    <img
-                                        src="assets/images/photos/20240812_115843.webp"
-                                        alt="Renan Alves de Oliveira"
-                                        loading="lazy"
-                                        width="800"
-                                        height="800"
-                                    />
-                                </div>
-                                <div class="photo-item">
-                                    <img
-                                        src="assets/images/photos/20241013_161325.webp"
-                                        alt="Renan Alves de Oliveira"
-                                        loading="lazy"
-                                        width="800"
-                                        height="800"
-                                    />
-                                </div>
-                                <div class="photo-item">
-                                    <img
-                                        src="assets/images/photos/20250802_164447.webp"
-                                        alt="Renan Alves de Oliveira"
-                                        loading="lazy"
-                                        width="800"
-                                        height="800"
-                                    />
-                                </div>
-                                <div class="photo-item">
-                                    <img
-                                        src="assets/images/photos/IMG_20191111_083224.webp"
-                                        alt="Renan Alves de Oliveira"
-                                        loading="lazy"
-                                        width="800"
-                                        height="800"
-                                    />
-                                </div>
-                                <div class="photo-item">
-                                    <img
-                                        src="assets/images/photos/G0086507.webp"
-                                        alt="Renan Alves de Oliveira"
-                                        loading="lazy"
-                                        width="800"
-                                        height="800"
-                                    />
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
+<section id="languages" aria-labelledby="languages-title">
+<h2 id="languages-title">Languages &amp; Certifications</h2>
+<dl class="skills">
+  <dt>Languages</dt><dd>Portuguese (Native), English (Full Professional Proficiency), Spanish (Comprehension)</dd>
+  <dt>Certifications</dt><dd>Data Science, Institute of Computing, Unicamp (100 h, 2022–2023)</dd>
+</dl>
+</section>
 
-        <!-- Experience Section -->
-        <section id="experience" class="section">
-            <div class="container">
-                <h2 class="section-title">Work Experience</h2>
-                <div class="timeline">
-                    <!-- AI Developer Specialist - BemAgro -->
-                    <div class="timeline-item glass-card">
-                        <div class="timeline-marker"></div>
-                        <div class="timeline-content">
-                            <div class="timeline-header">
-                                <h3>AI Developer Specialist</h3>
-                                <span class="company">BemAgro S.A.</span>
-                                <span class="period">March 2026 – Present</span>
-                                <span class="location">Ribeirão Preto, SP</span>
-                            </div>
-                            <ul class="timeline-description">
-                                <li>
-                                    Develop and support an end-to-end production Python pipeline for
-                                    geospatial analysis using artificial intelligence
-                                </li>
-                                <li>
-                                    Improved operational reliability and troubleshooting with
-                                    structured per-step status, timing and peak-memory metrics,
-                                    persistent logs, distributed tracing, stable exit codes, and
-                                    structured error handling for production failures
-                                </li>
-                                <li>
-                                    Provision and operate compute across cloud (OCI, Azure, GCP)
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <!-- AI Specialist - Turing -->
-                    <div class="timeline-item glass-card">
-                        <div class="timeline-marker"></div>
-                        <div class="timeline-content">
-                            <div class="timeline-header">
-                                <h3>AI Specialist</h3>
-                                <span class="company">Turing</span>
-                                <span class="period">May 2025 – January 2026</span>
-                                <span class="location">Campinas, SP</span>
-                            </div>
-                            <ul class="timeline-description">
-                                <li>
-                                    Deployed a scalable multi-tenant API on a Kubernetes cluster on
-                                    AWS, serving multiple client workloads from a single service
-                                </li>
-                                <li>
-                                    Deployed to production multi-agent systems on AWS managing 200+
-                                    specialized agents and 1K+ API integrations (LangChain,
-                                    LlamaIndex, n8n, WSO2)
-                                </li>
-                                <li>
-                                    Implemented RAG, web search, and third-party services to
-                                    automate complex back-office and service optimization workflows
-                                    at scale
-                                </li>
-                                <li>
-                                    Created and deployed APIs for Robotic Process Automation for GUI
-                                    apps and LLMs
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <!-- AI Specialist - Psyche Aerospace -->
-                    <div class="timeline-item glass-card">
-                        <div class="timeline-marker"></div>
-                        <div class="timeline-content">
-                            <div class="timeline-header">
-                                <h3>AI Specialist</h3>
-                                <span class="company">Psyche Aerospace</span>
-                                <span class="period">January 2025 – January 2026</span>
-                                <span class="location">Campinas, SP</span>
-                            </div>
-                            <ul class="timeline-description">
-                                <li>
-                                    Developed computer vision pipeline processing multispectral
-                                    drone and satellite imagery for automated crop health assessment
-                                </li>
-                                <li>
-                                    Built AWS infrastructure (EC2, SageMaker, Bedrock, EKS) to
-                                    automate web scraping and fine-tuning of Microsoft Phi-4 on
-                                    agricultural corpus
-                                </li>
-                                <li>
-                                    Implemented high-performance RAG system using GPU-accelerated
-                                    FAISS (FLAT index) over 3M+ documents, achieving 95-100% recall
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <!-- Project Leader - Samsung -->
-                    <div class="timeline-item glass-card">
-                        <div class="timeline-marker"></div>
-                        <div class="timeline-content">
-                            <div class="timeline-header">
-                                <h3>Project Leader</h3>
-                                <span class="company">Samsung Electronics</span>
-                                <span class="period">September 2023 – December 2024</span>
-                                <span class="location">Campinas, SP</span>
-                            </div>
-                            <ul class="timeline-description">
-                                <li>
-                                    Led end-to-end development of advanced fitness metrics for
-                                    Samsung Galaxy Watch (VO2max/%VO2max, AT/AnT, HRmax estimations)
-                                </li>
-                                <li>
-                                    Coordinated a 12-person cross-functional team to deliver
-                                    features to millions of active users
-                                </li>
-                                <li>
-                                    Maintained technical documentation and achieved on-time delivery
-                                    rate across product releases
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <!-- Data Engineer Sr - Samsung -->
-                    <div class="timeline-item glass-card">
-                        <div class="timeline-marker"></div>
-                        <div class="timeline-content">
-                            <div class="timeline-header">
-                                <h3>Data Engineer Sr</h3>
-                                <span class="company">Samsung Electronics</span>
-                                <span class="period">August 2022 – December 2024</span>
-                                <span class="location">Campinas, SP</span>
-                            </div>
-                            <ul class="timeline-description">
-                                <li>
-                                    Built automated ETL pipelines (Pandas, PostgreSQL) for
-                                    processing time-series health metrics, improving model training
-                                    efficiency
-                                </li>
-                                <li>
-                                    Implemented data quality framework with automated validation in
-                                    CI/CD (GitHub Actions), reducing production errors
-                                </li>
-                                <li>
-                                    Redesigned data ingestion and storage architecture (MinIO
-                                    S3-compatible object storage, PostgreSQL), improving data
-                                    retrieval speed and enabling real-time time-series monitoring
-                                    dashboards in Grafana and Power BI
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <!-- Researcher - UFES -->
-                    <div class="timeline-item glass-card">
-                        <div class="timeline-marker"></div>
-                        <div class="timeline-content">
-                            <div class="timeline-header">
-                                <h3>Researcher</h3>
-                                <span class="company">Universidade Federal do Espírito Santo</span>
-                                <span class="period">August 2018 – April 2024</span>
-                                <span class="location">Vitória, ES</span>
-                            </div>
-                            <ul class="timeline-description">
-                                <li>
-                                    Administered the research group's HPC cluster on Enterprise
-                                    Linux (CentOS), ensuring uptime and resource allocation
-                                </li>
-                                <li>
-                                    Developed interactive dashboard (Streamlit, later
-                                    React/TypeScript) for astronomical data visualization
-                                </li>
-                                <li>Mentored students in Python, Unix, and Shell</li>
-                                <li>
-                                    Optimized computational workflows with Cython, Numba, and
-                                    parallelization techniques
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <!-- Researcher Analyst - Simons Foundation -->
-                    <div class="timeline-item glass-card">
-                        <div class="timeline-marker"></div>
-                        <div class="timeline-content">
-                            <div class="timeline-header">
-                                <h3>Researcher Analyst</h3>
-                                <span class="company">Simons Foundation (Flatiron Institute)</span>
-                                <span class="period">November 2019 – May 2020</span>
-                                <span class="location">New York, NY</span>
-                            </div>
-                            <ul class="timeline-description">
-                                <li>
-                                    Developed high-performance neural emulator (PyTorch, ONNX,
-                                    OpenVINO) to accelerate dark matter simulations
-                                </li>
-                                <li>
-                                    Enabled single-GPU predictions of particle evolution using
-                                    StyleGAN-based architecture
-                                </li>
-                                <li>
-                                    Presented accepted paper at NeurIPS 2020 Machine Learning and
-                                    the Physical Sciences workshop
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <!-- Researcher - UEL -->
-                    <div class="timeline-item glass-card">
-                        <div class="timeline-marker"></div>
-                        <div class="timeline-content">
-                            <div class="timeline-header">
-                                <h3>Researcher</h3>
-                                <span class="company">Universidade Estadual de Londrina</span>
-                                <span class="period">August 2016 – July 2018</span>
-                                <span class="location">Londrina, PR</span>
-                            </div>
-                            <ul class="timeline-description">
-                                <li>
-                                    Validated non-Gaussianity and isotropy assumptions in
-                                    cosmological models through statistical analysis (Pearson's χ²
-                                    test) of Planck satellite Cosmic Microwave Background data
-                                </li>
-                                <li>
-                                    Developed
-                                    <a
-                                        href="https://oliveirara.github.io/polymv"
-                                        target="_blank"
-                                        style="color: var(--primary-color)"
-                                        >polymv</a
-                                    >, a Python/C software library for efficient conversion of
-                                    spherical harmonic coefficients to Cartesian vector
-                                    representations, with applications beyond cosmology
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <!-- Junior Researcher - Hydrologic Research Center -->
-                    <div class="timeline-item glass-card">
-                        <div class="timeline-marker"></div>
-                        <div class="timeline-content">
-                            <div class="timeline-header">
-                                <h3>Junior Researcher</h3>
-                                <span class="company">Hydrologic Research Center</span>
-                                <span class="period">May 2014 – July 2014</span>
-                                <span class="location">Del Mar, CA</span>
-                            </div>
-                            <ul class="timeline-description">
-                                <li>
-                                    Modeled critical failure conditions for landslide initiation
-                                    through geotechnical slope stability analysis, applying
-                                    continuum mechanics and numerical methods as part of a Science
-                                    Without Borders internship
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Projects Section -->
-        <section id="projects" class="section">
-            <div class="container">
-                <h2 class="section-title">Featured Projects</h2>
-                <div class="projects-grid">
-                    <!-- slcomp Project -->
-                    <div class="project-card glass-card">
-                        <h3><i class="fas fa-database"></i> slcomp</h3>
-                        <p class="project-description">
-                            Strong Gravitational Lensing Compilation - A comprehensive database of
-                            strong lensing systems providing tabular data, FITS cutouts, and
-                            processed images from multiple wide-field surveys. Featured in "The Last
-                            Stand Before Rubin" publication.
-                        </p>
-                        <div class="project-links">
-                            <a
-                                href="https://cosmoobs.github.io/slcomp"
-                                target="_blank"
-                                class="project-link"
-                            >
-                                <i class="fas fa-globe"></i> Dashboard
-                            </a>
-                            <a
-                                href="https://github.com/CosmoObs/slcomp"
-                                target="_blank"
-                                class="project-link"
-                            >
-                                <i class="fab fa-github"></i> Repository
-                            </a>
-                        </div>
-                        <div class="project-tags">
-                            <span
-                                class="project-tag"
-                                style="
-                                    background: linear-gradient(
-                                        135deg,
-                                        rgba(102, 126, 234, 0.8) 0%,
-                                        rgba(118, 75, 162, 0.8) 100%
-                                    );
-                                    color: white;
-                                    backdrop-filter: blur(10px);
-                                    border: 1px solid rgba(255, 255, 255, 0.2);
-                                    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
-                                "
-                                >Gravitational Lensing</span
-                            >
-                            <span
-                                class="project-tag"
-                                style="
-                                    background: linear-gradient(
-                                        135deg,
-                                        rgba(240, 147, 251, 0.8) 0%,
-                                        rgba(245, 87, 108, 0.8) 100%
-                                    );
-                                    color: white;
-                                    backdrop-filter: blur(10px);
-                                    border: 1px solid rgba(255, 255, 255, 0.2);
-                                    box-shadow: 0 4px 15px rgba(240, 147, 251, 0.3);
-                                "
-                                >Astronomy</span
-                            >
-                            <span
-                                class="project-tag"
-                                style="
-                                    background: linear-gradient(
-                                        135deg,
-                                        rgba(79, 172, 254, 0.8) 0%,
-                                        rgba(0, 242, 254, 0.8) 100%
-                                    );
-                                    color: white;
-                                    backdrop-filter: blur(10px);
-                                    border: 1px solid rgba(255, 255, 255, 0.2);
-                                    box-shadow: 0 4px 15px rgba(79, 172, 254, 0.3);
-                                "
-                                >Database</span
-                            >
-                            <span
-                                class="project-tag"
-                                style="
-                                    background: linear-gradient(
-                                        135deg,
-                                        rgba(67, 233, 123, 0.8) 0%,
-                                        rgba(56, 249, 215, 0.8) 100%
-                                    );
-                                    color: white;
-                                    backdrop-filter: blur(10px);
-                                    border: 1px solid rgba(255, 255, 255, 0.2);
-                                    box-shadow: 0 4px 15px rgba(67, 233, 123, 0.3);
-                                "
-                                >Data Visualization</span
-                            >
-                        </div>
-                    </div>
-
-                    <!-- polymv Project -->
-                    <div class="project-card glass-card">
-                        <h3><i class="fas fa-cube"></i> polymv</h3>
-                        <p class="project-description">
-                            Python/C software library for efficient conversion of spherical harmonic
-                            coefficients to Cartesian vector representations. Developed for
-                            cosmological analysis with applications in CMB data processing and
-                            beyond.
-                        </p>
-                        <div class="project-links">
-                            <a
-                                href="https://oliveirara.github.io/polymv/"
-                                target="_blank"
-                                class="project-link"
-                            >
-                                <i class="fas fa-book"></i> Documentation
-                            </a>
-                            <a
-                                href="https://github.com/oliveirara/polymv"
-                                target="_blank"
-                                class="project-link"
-                            >
-                                <i class="fab fa-github"></i> Repository
-                            </a>
-                        </div>
-                        <div class="project-tags">
-                            <span
-                                class="project-tag"
-                                style="
-                                    background: linear-gradient(
-                                        135deg,
-                                        rgba(250, 112, 154, 0.8) 0%,
-                                        rgba(254, 225, 64, 0.8) 100%
-                                    );
-                                    color: white;
-                                    backdrop-filter: blur(10px);
-                                    border: 1px solid rgba(255, 255, 255, 0.2);
-                                    box-shadow: 0 4px 15px rgba(250, 112, 154, 0.3);
-                                "
-                                >Python</span
-                            >
-                            <span
-                                class="project-tag"
-                                style="
-                                    background: linear-gradient(
-                                        135deg,
-                                        rgba(168, 237, 234, 0.8) 0%,
-                                        rgba(254, 214, 227, 0.8) 100%
-                                    );
-                                    color: #333;
-                                    backdrop-filter: blur(10px);
-                                    border: 1px solid rgba(255, 255, 255, 0.2);
-                                    box-shadow: 0 4px 15px rgba(168, 237, 234, 0.3);
-                                "
-                                >C</span
-                            >
-                            <span
-                                class="project-tag"
-                                style="
-                                    background: linear-gradient(
-                                        135deg,
-                                        rgba(255, 154, 158, 0.8) 0%,
-                                        rgba(254, 207, 239, 0.8) 100%
-                                    );
-                                    color: #333;
-                                    backdrop-filter: blur(10px);
-                                    border: 1px solid rgba(255, 255, 255, 0.2);
-                                    box-shadow: 0 4px 15px rgba(255, 154, 158, 0.3);
-                                "
-                                >Cosmology</span
-                            >
-                            <span
-                                class="project-tag"
-                                style="
-                                    background: linear-gradient(
-                                        135deg,
-                                        rgba(161, 140, 209, 0.8) 0%,
-                                        rgba(251, 194, 235, 0.8) 100%
-                                    );
-                                    color: white;
-                                    backdrop-filter: blur(10px);
-                                    border: 1px solid rgba(255, 255, 255, 0.2);
-                                    box-shadow: 0 4px 15px rgba(161, 140, 209, 0.3);
-                                "
-                                >Scientific Computing</span
-                            >
-                        </div>
-                    </div>
-
-                    <!-- JWST Lenses Project -->
-                    <div class="project-card glass-card">
-                        <h3><i class="fas fa-satellite"></i> JWST Lenses</h3>
-                        <p class="project-description">
-                            Interactive multi-band gallery of gravitational lensing systems observed
-                            by the James Webb Space Telescope.
-                        </p>
-                        <div class="project-links">
-                            <a
-                                href="https://oliveirara.github.io/jwst-lenses"
-                                target="_blank"
-                                class="project-link"
-                            >
-                                <i class="fas fa-globe"></i> Dashboard
-                            </a>
-                            <a
-                                href="https://github.com/oliveirara/jwst-lenses/"
-                                target="_blank"
-                                class="project-link"
-                            >
-                                <i class="fab fa-github"></i> Repository
-                            </a>
-                        </div>
-                        <div class="project-tags">
-                            <span
-                                class="project-tag"
-                                style="
-                                    background: linear-gradient(
-                                        135deg,
-                                        rgba(255, 236, 210, 0.8) 0%,
-                                        rgba(252, 182, 159, 0.8) 100%
-                                    );
-                                    color: #333;
-                                    backdrop-filter: blur(10px);
-                                    border: 1px solid rgba(255, 255, 255, 0.2);
-                                    box-shadow: 0 4px 15px rgba(255, 236, 210, 0.3);
-                                "
-                                >JWST</span
-                            >
-                            <span
-                                class="project-tag"
-                                style="
-                                    background: linear-gradient(
-                                        135deg,
-                                        rgba(168, 202, 186, 0.8) 0%,
-                                        rgba(93, 78, 117, 0.8) 100%
-                                    );
-                                    color: white;
-                                    backdrop-filter: blur(10px);
-                                    border: 1px solid rgba(255, 255, 255, 0.2);
-                                    box-shadow: 0 4px 15px rgba(168, 202, 186, 0.3);
-                                "
-                                >Image Processing</span
-                            >
-                            <span
-                                class="project-tag"
-                                style="
-                                    background: linear-gradient(
-                                        135deg,
-                                        rgba(102, 126, 234, 0.8) 0%,
-                                        rgba(118, 75, 162, 0.8) 100%
-                                    );
-                                    color: white;
-                                    backdrop-filter: blur(10px);
-                                    border: 1px solid rgba(255, 255, 255, 0.2);
-                                    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
-                                "
-                                >Gravitational Lensing</span
-                            >
-                            <span
-                                class="project-tag"
-                                style="
-                                    background: linear-gradient(
-                                        135deg,
-                                        rgba(240, 147, 251, 0.8) 0%,
-                                        rgba(245, 87, 108, 0.8) 100%
-                                    );
-                                    color: white;
-                                    backdrop-filter: blur(10px);
-                                    border: 1px solid rgba(255, 255, 255, 0.2);
-                                    box-shadow: 0 4px 15px rgba(240, 147, 251, 0.3);
-                                "
-                                >Astronomy</span
-                            >
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Skills Section -->
-        <section id="skills" class="section">
-            <div class="container">
-                <h2 class="section-title">Technical Skills</h2>
-                <div class="skills-grid">
-                    <div class="skill-category glass-card">
-                        <div class="skill-icon">
-                            <i class="fas fa-robot"></i>
-                        </div>
-                        <h3>AI & Machine Learning</h3>
-                        <div class="skill-tags">
-                            <span class="skill-tag">AI Agents</span>
-                            <span class="skill-tag">Deep Learning</span>
-                            <span class="skill-tag">Fine Tuning</span>
-                            <span class="skill-tag">Large Language Models</span>
-                            <span class="skill-tag">MLOps</span>
-                            <span class="skill-tag">Multimodal Prompting</span>
-                            <span class="skill-tag">ONNX</span>
-                            <span class="skill-tag">PyTorch</span>
-                            <span class="skill-tag">RAG</span>
-                        </div>
-                    </div>
-
-                    <div class="skill-category glass-card">
-                        <div class="skill-icon">
-                            <i class="fas fa-code"></i>
-                        </div>
-                        <h3>Programming & Testing</h3>
-                        <div class="skill-tags">
-                            <span class="skill-tag">C</span>
-                            <span class="skill-tag">Cython</span>
-                            <span class="skill-tag">Debugging</span>
-                            <span class="skill-tag">Numba</span>
-                            <span class="skill-tag">Python</span>
-                            <span class="skill-tag">pytest</span>
-                            <span class="skill-tag">R</span>
-                            <span class="skill-tag">Shell</span>
-                            <span class="skill-tag">TypeScript</span>
-                        </div>
-                    </div>
-
-                    <div class="skill-category glass-card">
-                        <div class="skill-icon">
-                            <i class="fas fa-cloud"></i>
-                        </div>
-                        <h3>DevOps & Cloud</h3>
-                        <div class="skill-tags">
-                            <span class="skill-tag">Amazon EC2</span>
-                            <span class="skill-tag">Amazon ECS</span>
-                            <span class="skill-tag">Amazon EKS</span>
-                            <span class="skill-tag">AWS</span>
-                            <span class="skill-tag">AWS SageMaker</span>
-                            <span class="skill-tag">Azure</span>
-                            <span class="skill-tag">CI/CD Pipelines</span>
-                            <span class="skill-tag">Cloud Computing</span>
-                            <span class="skill-tag">Docker</span>
-                            <span class="skill-tag">GitHub Actions</span>
-                            <span class="skill-tag">Google Cloud Platform</span>
-                            <span class="skill-tag">Infrastructure as Code</span>
-                            <span class="skill-tag">Kubernetes</span>
-                            <span class="skill-tag">Linux (CentOS/RHEL)</span>
-                            <span class="skill-tag">Oracle Cloud Infrastructure</span>
-                            <span class="skill-tag">Terraform</span>
-                        </div>
-                    </div>
-
-                    <div class="skill-category glass-card">
-                        <div class="skill-icon">
-                            <i class="fas fa-gauge-high"></i>
-                        </div>
-                        <h3>Operations & Observability</h3>
-                        <div class="skill-tags">
-                            <span class="skill-tag">Configuration Management</span>
-                            <span class="skill-tag">DevOps</span>
-                            <span class="skill-tag">Distributed Tracing</span>
-                            <span class="skill-tag">Grafana</span>
-                            <span class="skill-tag">Incident Response</span>
-                            <span class="skill-tag">Monitoring</span>
-                            <span class="skill-tag">Software Deployment</span>
-                            <span class="skill-tag">System Deployment</span>
-                            <span class="skill-tag">Troubleshooting</span>
-                        </div>
-                    </div>
-
-                    <div class="skill-category glass-card">
-                        <div class="skill-icon">
-                            <i class="fas fa-database"></i>
-                        </div>
-                        <h3>Data Engineering</h3>
-                        <div class="skill-tags">
-                            <span class="skill-tag">Data Pipelines</span>
-                            <span class="skill-tag">DVC</span>
-                            <span class="skill-tag">ETL</span>
-                            <span class="skill-tag">MinIO</span>
-                            <span class="skill-tag">MLflow</span>
-                            <span class="skill-tag">Pandas</span>
-                            <span class="skill-tag">Parsing</span>
-                            <span class="skill-tag">PostgreSQL</span>
-                            <span class="skill-tag">STAC</span>
-                            <span class="skill-tag">Web Scraping</span>
-                        </div>
-                    </div>
-
-                    <div class="skill-category glass-card">
-                        <div class="skill-icon">
-                            <i class="fas fa-chart-line"></i>
-                        </div>
-                        <h3>Data Analysis</h3>
-                        <div class="skill-tags">
-                            <span class="skill-tag">Analytical Skills</span>
-                            <span class="skill-tag">Bayesian Inference</span>
-                            <span class="skill-tag">Meta-Analysis</span>
-                            <span class="skill-tag">Monte Carlo</span>
-                            <span class="skill-tag">Multipole Vectors</span>
-                            <span class="skill-tag">Statistical Testing</span>
-                        </div>
-                    </div>
-
-                    <div class="skill-category glass-card">
-                        <div class="skill-icon">
-                            <i class="fas fa-server"></i>
-                        </div>
-                        <h3>HPC & Optimization</h3>
-                        <div class="skill-tags">
-                            <span class="skill-tag">Code Optimization</span>
-                            <span class="skill-tag">HPC</span>
-                            <span class="skill-tag">Parallel Computing</span>
-                        </div>
-                    </div>
-
-                    <div class="skill-category glass-card">
-                        <div class="skill-icon">
-                            <i class="fas fa-chart-bar"></i>
-                        </div>
-                        <h3>Visualization & Reporting</h3>
-                        <div class="skill-tags">
-                            <span class="skill-tag">Dashboard</span>
-                            <span class="skill-tag">DataViz</span>
-                            <span class="skill-tag">Power BI</span>
-                            <span class="skill-tag">React</span>
-                            <span class="skill-tag">Streamlit</span>
-                        </div>
-                    </div>
-
-                    <div class="skill-category glass-card">
-                        <div class="skill-icon">
-                            <i class="fas fa-code-branch"></i>
-                        </div>
-                        <h3>Ways of Working</h3>
-                        <div class="skill-tags">
-                            <span class="skill-tag">Agile Methodologies</span>
-                            <span class="skill-tag">Code Review</span>
-                            <span class="skill-tag">Confluence</span>
-                            <span class="skill-tag">Git</span>
-                            <span class="skill-tag">GitHub</span>
-                            <span class="skill-tag">GitLab</span>
-                            <span class="skill-tag">Jira</span>
-                            <span class="skill-tag">Mentoring</span>
-                            <span class="skill-tag">Technical Documentation</span>
-                        </div>
-                    </div>
-
-                    <div class="skill-category glass-card">
-                        <div class="skill-icon">
-                            <i class="fas fa-satellite"></i>
-                        </div>
-                        <h3>Satellite & Space Data</h3>
-                        <div class="skill-tags">
-                            <span class="skill-tag">Earth Observation</span>
-                            <span class="skill-tag">Geospatial Analysis</span>
-                            <span class="skill-tag">Hubble</span>
-                            <span class="skill-tag">JWST</span>
-                            <span class="skill-tag">Landsat</span>
-                            <span class="skill-tag">Multispectral Imagery</span>
-                            <span class="skill-tag">Planck</span>
-                            <span class="skill-tag">Planet</span>
-                            <span class="skill-tag">Remote Sensing</span>
-                            <span class="skill-tag">Satellite Imagery</span>
-                            <span class="skill-tag">Sentinel-2</span>
-                        </div>
-                    </div>
-
-                    <div class="skill-category glass-card">
-                        <div class="skill-icon">
-                            <i class="fas fa-briefcase"></i>
-                        </div>
-                        <h3>Domain Expertise</h3>
-                        <div class="skill-tags">
-                            <span class="skill-tag">Astrophysics</span>
-                            <span class="skill-tag">Consulting</span>
-                            <span class="skill-tag">Drones</span>
-                            <span class="skill-tag">Physics</span>
-                            <span class="skill-tag">Precision Agriculture</span>
-                            <span class="skill-tag">Product Development</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Education Section -->
-        <section id="education" class="section">
-            <div class="container">
-                <h2 class="section-title">Education</h2>
-                <div class="education-grid">
-                    <div class="education-card glass-card">
-                        <div class="education-icon">
-                            <img
-                                src="assets/images/logos/ufes_nomeReduzido_cor_fundosClaros.png"
-                                alt="UFES Logo"
-                            />
-                        </div>
-                        <h3>Doctor in Astrophysics, Cosmology and Gravitation</h3>
-                        <p class="institution">Universidade Federal do Espírito Santo</p>
-                        <p class="period">August 2018 – April 2024</p>
-                        <p class="location">Vitória, ES</p>
-                        <p class="thesis">
-                            Thesis:
-                            <em
-                                ><a
-                                    href="https://dspace4.ufes.br/items/189e4582-e947-4087-b652-b67e8460c390"
-                                    target="_blank"
-                                    >Probing cosmology with an eye on Rubin: from strong lensing to
-                                    the large scale structure of the universe</a
-                                ></em
-                            >
-                        </p>
-                    </div>
-
-                    <div class="education-card glass-card">
-                        <div class="education-icon">
-                            <img src="assets/images/logos/UEL-símbolo-cor.png" alt="UEL Logo" />
-                        </div>
-                        <h3>Master in Physics</h3>
-                        <p class="institution">Universidade Estadual de Londrina</p>
-                        <p class="period">August 2016 – July 2018</p>
-                        <p class="location">Londrina, PR</p>
-                        <p class="thesis">
-                            Dissertation:
-                            <em
-                                ><a
-                                    href="https://repositorio.uel.br/items/57f70108-4e95-4b67-ac8f-a4b929a1425e"
-                                    target="_blank"
-                                    >Testes de isotropia utilizando vetores de multipolo em pequenas
-                                    escalas</a
-                                ></em
-                            >
-                        </p>
-                    </div>
-
-                    <div class="education-card glass-card">
-                        <div class="education-icon">
-                            <img
-                                src="assets/images/logos/csusmLogo_FullNameHillsAbove_Black.png"
-                                alt="CSUSM Logo"
-                            />
-                        </div>
-                        <h3>Bachelor of Science in Applied Physics</h3>
-                        <p class="institution">California State University, San Marcos</p>
-                        <p class="period">July 2013 – May 2014</p>
-                        <p class="location">San Marcos, CA</p>
-                        <p class="thesis">Science Without Borders Program</p>
-                    </div>
-
-                    <div class="education-card glass-card">
-                        <div class="education-icon">
-                            <img src="assets/images/logos/UEL-símbolo-cor.png" alt="UEL Logo" />
-                        </div>
-                        <h3>Bachelor in Physics</h3>
-                        <p class="institution">Universidade Estadual de Londrina</p>
-                        <p class="period">March 2010 – March 2016</p>
-                        <p class="location">Londrina, PR</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Publications Section -->
-        <section id="publications" class="section">
-            <div class="container">
-                <h2 class="section-title">Publications</h2>
-                <div style="text-align: center; margin-bottom: 3rem">
-                    <a
-                        href="https://scholar.google.com/citations?user=WsKXAeQAAAAJ&hl=pt-BR"
-                        target="_blank"
-                        class="btn btn-primary"
-                    >
-                        <i class="ai ai-google-scholar"></i> View Full Publication List on Google
-                        Scholar
-                    </a>
-                </div>
-                <div class="publications-list">
-                    <!-- Publication 6 -->
-                    <div class="publication-item glass-card paper-color-1">
-                        <div class="pub-icon">
-                            <i class="fas fa-file-alt"></i>
-                        </div>
-                        <div class="pub-content">
-                            <h3>
-                                The Last Stand Before Rubin: a consolidated sample of strong lensing
-                                systems in wide-field surveys
-                            </h3>
-                            <p class="authors">
-                                <strong>Alves de Oliveira, R.</strong>, França, J. P. C., Makler, M.
-                            </p>
-                            <p class="journal">arXiv, 2025</p>
-                            <a
-                                href="https://arxiv.org/abs/2509.09798"
-                                target="_blank"
-                                class="pub-link"
-                            >
-                                <i class="fas fa-external-link-alt"></i> arXiv:2509.09798
-                            </a>
-                            <p class="publication-abstract">
-                                As the Vera Rubin Observatory begins its ten-year survey in 2025, it
-                                will probe key observables such as strong lensing (SL) by galaxies
-                                and clusters. In preparation for this new era, we assemble an
-                                extensive compilation of SL candidate systems from the literature,
-                                comprising over 30,000 unique objects that can be used as a watch
-                                list of known systems. By cross-matching this sample with
-                                photometric and spectroscopic catalogs, we construct two value-added
-                                tables containing key parameters for SL analysis, including lens and
-                                source redshifts and lens velocity dispersions $\sigma_v$. As a
-                                preparation for Rubin, we generate image cutouts for these systems
-                                in existing wide-field surveys with subarcsecond seeing, namely
-                                CFHTLens, CS82, RCSLens, KiDS, HSC, DES, and DESI Legacy. This
-                                sample, dubbed the ``Last Stand Before Rubin'' (LaStBeRu), has a
-                                myriad of applications, from using archival data to selections for
-                                follow-up projects and training of machine learning algorithms. As
-                                an application, we perform a test of General Relativity using these
-                                data, combining the effects of motion of massless particles (through
-                                SL modeling) and non-relativistic bodies through $\sigma_v$, which
-                                allow one to set constraints on the Post-Newtonian parameter
-                                $\gamma_{\mathrm{PPN}}$. Using the LaStBeRu database, we present an
-                                independent test of $\gamma_{\mathrm{PPN}}$ (distinct from previous
-                                analyses) and, for the first time, we present such a test
-                                exclusively with systems identifiable in ground-based images. By
-                                combining these data with the previously published samples, we
-                                obtain the most stringent constraint on $\gamma_{\mathrm{PPN}}$. Our
-                                results are consistent with GR at the $\sim$1-$\sigma$ level and
-                                with the previous results from the literature.
-                            </p>
-                        </div>
-                    </div>
-
-                    <!-- Publication 5 -->
-                    <div class="publication-item glass-card paper-color-2">
-                        <div class="pub-icon">
-                            <i class="fas fa-file-alt"></i>
-                        </div>
-                        <div class="pub-content">
-                            <h3>
-                                The Last Stand Before Rubin: semi-automated inverse modelling of
-                                galaxy-galaxy strong lensing systems
-                            </h3>
-                            <p class="authors">
-                                França, J. P. C., Makler, M., Beloto, I., Cypriano, E.,
-                                <strong>Alves de Oliveira, R.</strong>, Gonçalves, T. S.,
-                                Nightingale, J.
-                            </p>
-                            <p class="journal">
-                                Proceedings of the International Astronomical Union, 2024
-                            </p>
-                            <a
-                                href="https://doi.org/10.1017/S1743921323004222"
-                                target="_blank"
-                                class="pub-link"
-                            >
-                                <i class="fas fa-external-link-alt"></i> 10.1017/S1743921323004222
-                            </a>
-                            <p class="publication-abstract">
-                                Galaxy-galaxy strong lensing (SL) systems provide a unique
-                                opportunity to test modified gravity theories. Deviations from
-                                General Relativity are encoded in the post-Newtonian parameter
-                                ($\gamma$). As a preparation for the upcoming data from the Vera
-                                Rubin Observatory Legacy Survey of Space and Time (LSST), our
-                                research group collected imaging data of SL systems from
-                                ground-based telescopes and conducted spectroscopic observations of
-                                21 systems on the Southern Astrophysical Research (SOAR) Telescope
-                                to measure the lens velocity dispersions, $\sigma_v$. We briefly
-                                describe the semi-automated SL modelling of the systems in this
-                                sample and combine the results with $\sigma_v$ from SOAR to derive
-                                an estimate for $\gamma$. Our preliminary results yield a value of
-                                $\gamma=1.17^{+0.29}_{-0.33}$, which is consistent with General
-                                Relativity. Although the error bars are limited by the sample size,
-                                this result represents the first constraint on modified gravity
-                                obtained purely from ground-based data, with a sample completely
-                                independent from previous studies, and which allows for a self
-                                consistent end-to-end analysis.
-                            </p>
-                        </div>
-                    </div>
-
-                    <!-- Publication 4 -->
-                    <div class="publication-item glass-card paper-color-3">
-                        <div class="pub-icon">
-                            <i class="fas fa-file-alt"></i>
-                        </div>
-                        <div class="pub-content">
-                            <h3>
-                                Field-level Neural Network Emulator for Cosmological N-body
-                                Simulations
-                            </h3>
-                            <p class="authors">
-                                Jamieson, D., Li, Y., <strong>Alves de Oliveira, R.</strong>,
-                                Villaescusa-Navarro, F., Ho, S., Spergel, D. N.
-                            </p>
-                            <p class="journal">The Astrophysical Journal, 2023</p>
-                            <a
-                                href="https://iopscience.iop.org/article/10.3847/1538-4357/acdb6c"
-                                target="_blank"
-                                class="pub-link"
-                            >
-                                <i class="fas fa-external-link-alt"></i> 10.3847/1538-4357/acdb6c
-                            </a>
-                            <p class="publication-abstract">
-                                We build a field-level emulator for cosmic structure formation that
-                                is accurate in the nonlinear regime. Our emulator consists of two
-                                convolutional neural networks trained to output the nonlinear
-                                displacements and velocities of $N$-body simulation particles based
-                                on their linear inputs. Cosmology dependence is encoded in the form
-                                of style parameters at each layer of the neural network, enabling
-                                the emulator to effectively interpolate the outcomes of structure
-                                formation between different flat Lambda cold dark matter cosmologies
-                                over a wide range of background matter densities. The neural network
-                                architecture makes the model differentiable by construction,
-                                providing a powerful tool for fast field-level inference. We test
-                                the accuracy of our method by considering several summary
-                                statistics, including the density power spectrum with and without
-                                redshift space distortions, the displacement power spectrum, the
-                                momentum power spectrum, the density bispectrum, halo abundances,
-                                and halo profiles with and without redshift space distortions. We
-                                compare these statistics from our emulator with the full $N$-body
-                                results, the COmoving Lagrangian Acceleration (COLA) method, and a
-                                fiducial neural network with no cosmological dependence. We find
-                                that our emulator gives accurate results down to scales of $k\sim 1$
-                                Mpc$^{-1}$ $h$, representing a considerable improvement over both
-                                COLA and the fiducial neural network. We also demonstrate that our
-                                emulator generalizes well to initial conditions containing
-                                primordial non-Gaussianity without the need for any additional style
-                                parameters or retraining.
-                            </p>
-                        </div>
-                    </div>
-
-                    <!-- Publication 3 -->
-                    <div class="publication-item glass-card paper-color-4">
-                        <div class="pub-icon">
-                            <i class="fas fa-file-alt"></i>
-                        </div>
-                        <div class="pub-content">
-                            <h3>
-                                Simple lessons from complex learning: what a neural network model
-                                learns about cosmic structure formation
-                            </h3>
-                            <p class="authors">
-                                Jamieson, D., Li, Y., He, S., Villaescusa-Navarro, F., Ho, S.,
-                                <strong>Alves de Oliveira, R.</strong>, Spergel, D. N.
-                            </p>
-                            <p class="journal">PNAS Nexus, 2022</p>
-                            <a
-                                href="https://doi.org/10.1093/pnasnexus/pgac250"
-                                target="_blank"
-                                class="pub-link"
-                            >
-                                <i class="fas fa-external-link-alt"></i> 10.1093/pnasnexus/pgac250
-                            </a>
-                            <p class="publication-abstract">
-                                We train a neural network model to predict the full phase space
-                                evolution of cosmological $N$-body simulations. Its success implies
-                                that the neural network model is accurately approximating the
-                                Green's function expansion that relates the initial conditions of
-                                the simulations to its outcome at later times in the deeply
-                                nonlinear regime. We test the accuracy of this approximation by
-                                assessing its performance on well understood simple cases that have
-                                either known exact solutions or well understood expansions. These
-                                scenarios include spherical configurations, isolated plane waves,
-                                and two interacting plane waves: initial conditions that are very
-                                different from the Gaussian random fields used for training. We find
-                                our model generalizes well to these well understood scenarios,
-                                demonstrating that the networks have inferred general physical
-                                principles and learned the nonlinear mode couplings from the
-                                complex, random Gaussian training data. These tests also provide a
-                                useful diagnostic for finding the model's strengths and weaknesses,
-                                and identifying strategies for model improvement. We also test the
-                                model on initial conditions that contain only transverse modes, a
-                                family of modes that differ not only in their phases but also in
-                                their evolution from the longitudinal growing modes used in the
-                                training set. When the network encounters these initial conditions
-                                that are orthogonal to the training set, the model fails completely.
-                                In addition to these simple configurations, we evaluate the model's
-                                predictions for the density, displacement, and momentum power
-                                spectra with standard initial conditions for $N$-body simulations.
-                                We compare these summary statistics against $N$-body results and an
-                                approximate, fast simulation method called COLA. Our model achieves
-                                percent level accuracy at nonlinear scales of $k\sim 1$ Mpc$^{-1}h$,
-                                representing a significant improvement over COLA.
-                            </p>
-                        </div>
-                    </div>
-
-                    <!-- Publication 2 -->
-                    <div class="publication-item glass-card paper-color-5">
-                        <div class="pub-icon">
-                            <i class="fas fa-file-alt"></i>
-                        </div>
-                        <div class="pub-content">
-                            <h3>
-                                Fast and Accurate Non-Linear Predictions of Universes with Deep
-                                Learning
-                            </h3>
-                            <p class="authors">
-                                <strong>Alves de Oliveira, R.</strong>, Li, Y., Villaescusa-Navarro,
-                                F., Ho, S., Spergel, D. N.
-                            </p>
-                            <p class="journal">arXiv, 2020</p>
-                            <a
-                                href="https://arxiv.org/abs/2012.00240"
-                                target="_blank"
-                                class="pub-link"
-                            >
-                                <i class="fas fa-external-link-alt"></i> arXiv:2012.00240
-                            </a>
-                            <p class="publication-abstract">
-                                Cosmologists aim to model the evolution of initially low amplitude
-                                Gaussian density fluctuations into the highly non-linear "cosmic
-                                web" of galaxies and clusters. They aim to compare simulations of
-                                this structure formation process with observations of large-scale
-                                structure traced by galaxies and infer the properties of the dark
-                                energy and dark matter that make up 95% of the universe. These
-                                ensembles of simulations of billions of galaxies are computationally
-                                demanding, so that more efficient approaches to tracing the
-                                non-linear growth of structure are needed. We build a V-Net based
-                                model that transforms fast linear predictions into fully nonlinear
-                                predictions from numerical simulations. Our NN model learns to
-                                emulate the simulations down to small scales and is both faster and
-                                more accurate than the current state-of-the-art approximate methods.
-                                It also achieves comparable accuracy when tested on universes of
-                                significantly different cosmological parameters from the one used in
-                                training. This suggests that our model generalizes well beyond our
-                                training set.
-                            </p>
-                        </div>
-                    </div>
-
-                    <!-- Publication 1 -->
-                    <div class="publication-item glass-card paper-color-6">
-                        <div class="pub-icon">
-                            <i class="fas fa-file-alt"></i>
-                        </div>
-                        <div class="pub-content">
-                            <h3>
-                                CMB statistical isotropy confirmation at all scales using multipole
-                                vectors
-                            </h3>
-                            <p class="authors">
-                                <strong>Alves de Oliveira, R.</strong>, Pereira, T. S., Quartin, M.
-                            </p>
-                            <p class="journal">Physics of the Dark Universe, 2020</p>
-                            <a
-                                href="https://doi.org/10.1016/j.dark.2020.100608"
-                                target="_blank"
-                                class="pub-link"
-                            >
-                                <i class="fas fa-external-link-alt"></i> 10.1016/j.dark.2020.100608
-                            </a>
-                            <p class="publication-abstract">
-                                We present an efficient numerical code and conduct, for the first
-                                time, a null and model-independent CMB test of statistical isotropy
-                                using Multipole Vectors (MVs) at all scales. Because MVs are
-                                insensitive to the angular power spectrum $C_\ell$, our results are
-                                independent from the assumed cosmological model. We avoid a
-                                posteriori choices and use a pre-defined range of scales $\ell \in
-                                [2, 30]$, $\ell \in [2, 600]$ and $\ell \in [2, 1500]$ in our
-                                analyses. We find that all four masked Planck maps, both from the
-                                2015 and 2018 releases, are in agreement with statistical isotropy
-                                for $\ell \in [2, 30]$, $\ell \in [2, 600]$. For $\ell \in [2,
-                                1500]$ we detect anisotropies but this is indicative of simply the
-                                anisotropy in the noise: there is no anisotropy for $\ell &lt; 1300$
-                                and an increasing level of anisotropy at higher multipoles. Our
-                                finding of no large-scale anisotropies seem to be a consequence of
-                                avoiding a posteriori statistics. We also find that the degree of
-                                anisotropy in the full sky (i.e., unmasked) maps vary enormously
-                                (between less than 5 and over 1000 standard deviations) among the
-                                different mapmaking procedures and data releases.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Contact Section -->
-        <section id="contact" class="section">
-            <div class="container">
-                <h2 class="section-title">Get In Touch</h2>
-                <div class="contact-content glass-card">
-                    <div class="contact-info">
-                        <p class="contact-intro">
-                            Let's discuss opportunities, collaborations, and ideas!
-                        </p>
-                        <div
-                            class="contact-methods"
-                            style="display: flex; justify-content: center; gap: 2rem"
-                        >
-                            <a
-                                href="mailto:fisica.renan@gmail.com"
-                                class="contact-icon"
-                                title="Email: fisica.renan@gmail.com"
-                            >
-                                <i class="fas fa-envelope"></i>
-                            </a>
-                            <a
-                                href="https://www.linkedin.com/in/oliveirara/"
-                                target="_blank"
-                                class="contact-icon"
-                                title="LinkedIn: linkedin.com/in/oliveirara"
-                            >
-                                <i class="fab fa-linkedin"></i>
-                            </a>
-                            <a
-                                href="https://github.com/oliveirara/"
-                                target="_blank"
-                                class="contact-icon"
-                                title="GitHub: github.com/oliveirara"
-                            >
-                                <i class="fab fa-github"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Footer -->
-        <footer class="footer">
-            <div class="container">
-                <p>&copy; 2026 Renan Alves de Oliveira.</p>
-            </div>
-        </footer>
-
-        <script type="module" src="script.js"></script>
-    </body>
+<p class="more">Publications, talks, teaching, awards and service are on the <a href="research/">research page</a>.</p>
+</main>
+<footer>
+  <p>Last updated December 2026. Generated from the same source as the PDF and Markdown versions.</p>
+</footer>
+<script>
+  (function () {
+    var root = document.documentElement, btn = document.querySelector('.theme-toggle');
+    var meta = document.querySelector('meta[name=theme-color]');
+    function label() {
+      var light = root.dataset.theme === 'light';
+      btn.textContent = light ? 'Dark theme' : 'Light theme';
+      meta.content = light ? '#fbfaf7' : '#141413';
+    }
+    btn.hidden = false;
+    label();
+    btn.addEventListener('click', function () {
+      var next = root.dataset.theme === 'light' ? 'dark' : 'light';
+      root.dataset.theme = next;
+      try { localStorage.setItem('theme', next); } catch (e) {}
+      label();
+    });
+  })();
+</script>
+</body>
 </html>
