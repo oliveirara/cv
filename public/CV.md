@@ -20,12 +20,10 @@ BemAgro S.A., Ribeirão Preto, SP (Remote)
 *Mar 2026 – Present*
 
 - Built and operated the production satellite weed-mapping pipeline (Sentinel-2 ingestion from STAC catalogs, cloud masking, super-resolution, per-field weed-pressure maps) powering the client-facing product on ephemeral Oracle Cloud (OCI) VMs, serving 1,100+ farms across ~5,200 runs in a single production week (peak of 270 concurrent VMs) and 13,100+ successful runs.
-- Developed the weed-mapping model from its first version (CNN) to its replacement by a fine-tuned Vision Transformer foundation model, validated against drone ground truth with cross-validation and bootstrap 95% CIs: +37% weed-patch IoU, −27% missed heavily infested fields, and nearly 2× more infested fields estimated with lower error.
-- Developed a computer vision pipeline processing multispectral drone and satellite imagery (NDVI, SAVI, EVI, among others) for automated crop health assessment and precision recommendations.
+- Developed the weed-mapping model, with multispectral bands and vegetation indices (NDVI, SAVI, EVI, among others) as features, from its first version (CNN) to its replacement by a fine-tuned Vision Transformer foundation model, validated against drone ground truth with cross-validation and bootstrap 95% CIs: +37% weed-patch IoU, −27% missed heavily infested fields, and nearly 2× more infested fields estimated with lower error.
 - Accelerated CPU inference 2.8× (bf16, ≤0.36 pp drift) with memory-budgeted processing to fit large farms on 8 GB VMs. Hardened reliability with automatic failover between satellite data providers and a structured retryable/non-retryable error taxonomy.
-- Implemented end-to-end run_id tracing across scheduler, VM, and pipeline with per-step latency and peak-RAM profiling; established a model registry with GitHub Actions model promotion workflows, MLflow tracking, and 770+ pytest tests.
+- Implemented end-to-end run_id tracing across scheduler, VM, and pipeline with per-step latency and peak-RAM profiling; established a model registry with GitHub Actions model promotion workflows, MLflow tracking, and 770+ pytest tests, on infrastructure spanning OCI, Azure, and GCP.
 - Integrated the pipeline with the company's geospatial platform (FastAPI, Celery, PostgreSQL/PostGIS): scheduled acquisitions, ingestion APIs, and parallel bucket uploads with idempotent retries.
-- Provisioned and operated compute across OCI, Azure, and GCP.
 - Partnered with Sales, Customer Success, and external clients to define product and UI improvements; presented statistical model diagnostics and roadmaps directly to the CEO.
 - Accelerated engineering delivery with AI coding tools (Claude Code, Codex, Antigravity, Kiro), backed by rigorous code review and automated testing.
 
@@ -34,7 +32,7 @@ Turing (formerly Psyche Aerospace), Campinas, SP
 *Jan 2025 – Jan 2026*
 
 - Architected and deployed production multi-agent systems on AWS managing 200+ specialized agents and 1,000+ API integrations (LangChain, LlamaIndex, n8n, WSO2) with RAG, web search, and third-party services to automate complex back-office workflows at scale.
-- Deployed a scalable multi-tenant FastAPI service on Kubernetes (AWS EKS), serving multiple client workloads from a unified service.
+- Deployed a multi-tenant FastAPI service on Kubernetes (AWS EKS) serving several client workloads.
 - Built an automated image analysis and environmental recovery reporting pipeline for an enterprise client using the Anthropic Claude API and OpenAI API, converting raw imagery into structured, domain-specific reports.
 - Created and deployed APIs for Robotic Process Automation (RPA) integrating GUI applications and LLMs.
 - Implemented a high-performance RAG system using GPU-accelerated FAISS (flat index) over 3M+ documents, achieving 95–100% recall with low latency for hallucination detection and real-time information retrieval.
@@ -61,10 +59,10 @@ Campinas, SP
 Universidade Federal do Espírito Santo (UFES) & CBPF, Vitória, ES  
 *Aug 2018 – Apr 2024*
 
-- Built a consolidated compilation of 30,000+ strong gravitational lensing systems from 50+ literature catalogs ahead of the Rubin Observatory, cross-matched with redshifts and velocity dispersions, and used it to test General Relativity: combined with previous samples, it gives the most stringent constraint on the PPN parameter γ.
+- Built a consolidated compilation of 30,000+ strong gravitational lensing systems from 50+ literature catalogs ahead of the Rubin Observatory, cross-matched with photometric and spectroscopic catalogs (e.g., SDSS, LAMOST) for redshifts and velocity dispersions, and used it to test General Relativity: combined with previous samples, it gives the most stringent constraint on the PPN parameter γ.
 - Built a static-site data platform for the 30k-system catalog: a Python ETL that reads from an S3-compatible object store and writes sharded JSON, a React/TypeScript front end with client-side search (first version in Streamlit), and CI/CD on GitHub Actions; cut the initial data load from 125 MB to 6 MB.
 - Selected targets and prepared imaging cutouts, finding charts, and visibility plots for spectroscopic follow-up proposals (Gemini, SOAR, CASLEO, SIFS) with collaborators in Brazil, Argentina, and the US.
-- Generated image cutouts for the catalog in seven wide-field surveys (CFHTLenS, CS82, RCSLenS, KiDS, HSC, DES, DESI Legacy) and cross-matched it with photometric and spectroscopic catalogs (e.g., SDSS, LAMOST).
+- Generated image cutouts for the catalog in seven wide-field surveys (CFHTLenS, CS82, RCSLenS, KiDS, HSC, DES, DESI Legacy).
 - Administered the research group's HPC cluster on Enterprise Linux (CentOS) from 2019; optimized computational workflows with Cython, Numba, and parallelization, and mentored students in Python and Unix/Shell.
 
 ### Visiting Researcher (Ph.D. Sandwich, CAPES-PDSE)
@@ -106,7 +104,7 @@ Universidade Federal do Espírito Santo (UFES), Vitória, ES
 Universidade Estadual de Londrina (UEL), Londrina, PR  
 *Aug 2016 – Sep 2018*
 
-- Dissertation: *Isotropy Tests Using Multipole Vectors on Small Scales*. Advisor: Thiago dos Santos Pereira. CAPES scholarship.
+- Dissertation (in Portuguese): *Testes de isotropia utilizando vetores de multipolo em pequenas escalas* (Isotropy Tests Using Multipole Vectors on Small Scales). Advisor: Thiago dos Santos Pereira. CAPES scholarship.
 
 ### Exchange Student, Applied Physics (Science without Borders)
 California State University San Marcos (CSUSM), San Marcos, CA  
@@ -192,7 +190,6 @@ Universidade Estadual de Londrina (UEL), Londrina, PR
 
 ## Service, Organization & Outreach
 
-- HPC cluster administrator, research group (PPGCosmo), UFES (2019 – 2024)
 - Student representative (one-year term), Graduate Program in Astrophysics, Cosmology and Gravitation (PPGCosmo), UFES (2021)
 - Public talks: gravitational lensing at *O Universo no Parque* (Vitória, 2019); career talks on being an astrophysicist (2021); *Solar Telescopes* at Super STEM Saturday (San Marcos, CA, 2014) (2014 – 2021)
 - Organizer: First Winter School of the Physics Graduate Program (2017) and Physics Department Seminar Series (2016), UEL; website maintenance for the graduate program and the theoretical physics group (2011 – 2018)

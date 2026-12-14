@@ -77,7 +77,7 @@
 </header>
 <nav class="topnav" aria-label="Sections of this site">
   <div class="tabs"><a href="../">Industry</a> <a href="./" aria-current="page">Research</a></div>
-  <div class="actions"><a class="button" href="/cv/CV-academic.pdf">Academic CV (PDF)</a> <a class="button" href="/cv/CV.md">Markdown</a> <button class="theme-toggle" type="button" hidden>Light theme</button></div>
+  <div class="actions"><a class="button" href="/cv/CV-academic.pdf">Academic CV (PDF)</a> <a class="button" href="/cv/CV.md">Markdown</a> <button class="theme-toggle" type="button" aria-label="Switch to light theme" title="Switch to light theme" hidden><svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg><svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg></button></div>
 </nav>
 <main id="main">
 <section id="about" aria-labelledby="about-title">
@@ -115,10 +115,10 @@
   <div class="entry-head"><h3>Researcher (Ph.D.)</h3><p class="date">Aug 2018 – Apr 2024</p></div>
   <p class="org">Universidade Federal do Espírito Santo (UFES) &amp; CBPF, Vitória, ES</p>
   <ul>
-    <li>Built a consolidated compilation of 30,000+ strong gravitational lensing systems from 50+ literature catalogs ahead of the Rubin Observatory, cross-matched with redshifts and velocity dispersions, and used it to test General Relativity: combined with previous samples, it gives the most stringent constraint on the PPN parameter γ.</li>
+    <li>Built a consolidated compilation of 30,000+ strong gravitational lensing systems from 50+ literature catalogs ahead of the Rubin Observatory, cross-matched with photometric and spectroscopic catalogs (e.g., SDSS, LAMOST) for redshifts and velocity dispersions, and used it to test General Relativity: combined with previous samples, it gives the most stringent constraint on the PPN parameter γ.</li>
     <li>Built a static-site data platform for the 30k-system catalog: a Python ETL that reads from an S3-compatible object store and writes sharded JSON, a React/TypeScript front end with client-side search (first version in Streamlit), and CI/CD on GitHub Actions; cut the initial data load from 125 MB to 6 MB.</li>
     <li>Selected targets and prepared imaging cutouts, finding charts, and visibility plots for spectroscopic follow-up proposals (Gemini, SOAR, CASLEO, SIFS) with collaborators in Brazil, Argentina, and the US.</li>
-    <li>Generated image cutouts for the catalog in seven wide-field surveys (CFHTLenS, CS82, RCSLenS, KiDS, HSC, DES, DESI Legacy) and cross-matched it with photometric and spectroscopic catalogs (e.g., SDSS, LAMOST).</li>
+    <li>Generated image cutouts for the catalog in seven wide-field surveys (CFHTLenS, CS82, RCSLenS, KiDS, HSC, DES, DESI Legacy).</li>
     <li>Administered the research group's HPC cluster on Enterprise Linux (CentOS) from 2019; optimized computational workflows with Cython, Numba, and parallelization, and mentored students in Python and Unix/Shell.</li>
   </ul>
 </article>
@@ -168,7 +168,7 @@
   <div class="entry-head"><h3>M.Sc. in Physics</h3><p class="date">Aug 2016 – Sep 2018</p></div>
   <p class="org">Universidade Estadual de Londrina (UEL), Londrina, PR</p>
   <ul>
-    <li>Dissertation: <em>Isotropy Tests Using Multipole Vectors on Small Scales</em>. Advisor: Thiago dos Santos Pereira. CAPES scholarship.</li>
+    <li>Dissertation (in Portuguese): <em>Testes de isotropia utilizando vetores de multipolo em pequenas escalas</em> (Isotropy Tests Using Multipole Vectors on Small Scales). Advisor: Thiago dos Santos Pereira. CAPES scholarship.</li>
   </ul>
 </article>
 <article class="entry">
@@ -191,7 +191,6 @@
   <li><span><strong>polyMV</strong> — Python/C library converting spherical harmonic coefficients into multipole and Fréchet vectors (ascl:2007.009). <a href="https://github.com/oliveirara/polymv">github.com/oliveirara/polymv</a></span><span class="date">2017 – 2026</span></li>
   <li><span><strong>trilogy</strong> — Python 3 port and sole maintainer of Dan Coe's tool that converts astronomical FITS images into color images, published on PyPI (v1.1.1); referenced in the original project. <a href="https://github.com/oliveirara/trilogy">github.com/oliveirara/trilogy</a></span><span class="date">2022 – 2026</span></li>
   <li><span><strong>JWST Lenses</strong> — Interactive multi-band gallery of JWST lensing systems (TypeScript), with a Python pipeline that queries MAST and builds white-balanced RGB composites with trilogy. <a href="https://oliveirara.github.io/jwst-lenses">oliveirara.github.io/jwst-lenses</a></span><span class="date">2025</span></li>
-  <li><span><strong>Skin cancer detection from photographs (Programa Centelha ES, FAPES/FINEP)</strong> — Technical co-founder in a four-person team; developed CNN prototypes (ResNet, EfficientNet) for skin lesion classification; the proposal was selected for funding in the state's innovation program.</span><span class="date">2019 – 2020</span></li>
 </ul>
 </section>
 
@@ -244,7 +243,6 @@
 <section id="service" aria-labelledby="service-title">
 <h2 id="service-title">Service, Organization &amp; Outreach</h2>
 <ul class="dated">
-  <li><span>HPC cluster administrator, research group (PPGCosmo), UFES</span><span class="date">2019 – 2024</span></li>
   <li><span>Student representative (one-year term), Graduate Program in Astrophysics, Cosmology and Gravitation (PPGCosmo), UFES</span><span class="date">2021</span></li>
   <li><span>Public talks: gravitational lensing at <em>O Universo no Parque</em> (Vitória, 2019); career talks on being an astrophysicist (2021); <em>Solar Telescopes</em> at Super STEM Saturday (San Marcos, CA, 2014)</span><span class="date">2014 – 2021</span></li>
   <li><span>Organizer: First Winter School of the Physics Graduate Program (2017) and Physics Department Seminar Series (2016), UEL; website maintenance for the graduate program and the theoretical physics group</span><span class="date">2011 – 2018</span></li>
@@ -278,16 +276,15 @@
 
 <p class="more">Industry experience is on the <a href="../">main page</a>.</p>
 </main>
-<footer>
-  <p>Last updated December 2026. Generated from the same source as the PDF and Markdown versions.</p>
-</footer>
 <script>
   (function () {
     var root = document.documentElement, btn = document.querySelector('.theme-toggle');
     var meta = document.querySelector('meta[name=theme-color]');
     function label() {
       var light = root.dataset.theme === 'light';
-      btn.textContent = light ? 'Dark theme' : 'Light theme';
+      var text = light ? 'Switch to dark theme' : 'Switch to light theme';
+      btn.setAttribute('aria-label', text);
+      btn.title = text;
       meta.content = light ? '#fbfaf7' : '#141413';
     }
     btn.hidden = false;
