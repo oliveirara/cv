@@ -34,6 +34,20 @@ html {
     -webkit-text-size-adjust: 100%;
 }
 
+/* Scale everything up on large screens; the column grows with it,
+   so the line length stays the same. */
+@media (min-width: 1280px) {
+    html {
+        font-size: 112.5%;
+    }
+}
+
+@media (min-width: 1680px) {
+    html {
+        font-size: 125%;
+    }
+}
+
 body {
     margin: 0 auto;
     max-width: 42rem;
@@ -87,8 +101,8 @@ button:focus-visible {
 
 .photo {
     flex: none;
-    width: 128px;
-    height: 128px;
+    width: 8rem;
+    height: 8rem;
     border-radius: 50%;
     object-fit: cover;
     box-shadow: 0 0 0 1px var(--rule);
@@ -131,6 +145,10 @@ h1 {
 
 .contact a:hover {
     color: var(--accent);
+}
+
+.contact.profiles {
+    margin-top: 0.9rem;
 }
 
 /* Navigation between the two pages */
@@ -178,6 +196,11 @@ h1 {
     gap: 0.5rem;
 }
 
+.actions-label {
+    color: var(--muted);
+    font: 0.88rem var(--sans);
+}
+
 .button,
 .theme-toggle {
     padding: 0.3rem 0.8rem;
@@ -196,9 +219,8 @@ h1 {
 }
 
 .theme-toggle {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
+    display: inline-grid;
+    place-items: center;
     padding: 0.34rem;
     color: var(--muted);
     line-height: 1;
@@ -212,22 +234,39 @@ h1 {
     color: var(--accent);
 }
 
+/* Sun and moon share one cell and morph into each other */
 .theme-toggle svg {
     display: block;
+    grid-area: 1 / 1;
     width: 1.05rem;
     height: 1.05rem;
+    transition:
+        transform 0.5s cubic-bezier(0.4, 0, 0.2, 1),
+        opacity 0.3s ease;
 }
 
-.theme-toggle .icon-moon {
-    display: none;
-}
-
+.theme-toggle .icon-moon,
 :root[data-theme='light'] .theme-toggle .icon-sun {
-    display: none;
+    opacity: 0;
+    transform: rotate(90deg) scale(0.4);
 }
 
 :root[data-theme='light'] .theme-toggle .icon-moon {
-    display: block;
+    opacity: 1;
+    transform: none;
+}
+
+/* Theme switch: the new theme spreads in a circle from the button (JS) */
+::view-transition-old(root),
+::view-transition-new(root) {
+    animation: none;
+    mix-blend-mode: normal;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .theme-toggle svg {
+        transition: none;
+    }
 }
 
 /* Sections */
@@ -384,8 +423,8 @@ h4 {
     }
 
     .photo {
-        width: 96px;
-        height: 96px;
+        width: 6rem;
+        height: 6rem;
     }
 
     h1 {
