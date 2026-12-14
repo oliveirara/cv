@@ -3,21 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Renan Alves de Oliveira — AI &amp; Software Engineer | Production Data &amp; AI Systems | Ph.D. in Astrophysics</title>
-<meta name="description" content="AI and Software Engineer with a Ph.D. in Astrophysics. I started out building computational models for astronomical data; today I design, build, and ship…">
+<title>Renan Alves de Oliveira — AI &amp; Software Engineer | Machine Learning &amp; Data Engineering | Ph.D. in Astrophysics</title>
+<meta name="description" content="AI and Software Engineer with a Ph.D. in Astrophysics. I started out building computational models for astronomical data; today I design, build, and run data…">
 <meta name="author" content="Renan Alves de Oliveira">
 <link rel="canonical" href="https://oliveirara.github.io/cv/">
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" content="#141413">
 <meta property="og:type" content="profile">
 <meta property="og:site_name" content="Renan Alves de Oliveira">
-<meta property="og:title" content="Renan Alves de Oliveira — AI &amp; Software Engineer | Production Data &amp; AI Systems | Ph.D. in Astrophysics">
-<meta property="og:description" content="AI and Software Engineer with a Ph.D. in Astrophysics. I started out building computational models for astronomical data; today I design, build, and ship…">
+<meta property="og:title" content="Renan Alves de Oliveira — AI &amp; Software Engineer | Machine Learning &amp; Data Engineering | Ph.D. in Astrophysics">
+<meta property="og:description" content="AI and Software Engineer with a Ph.D. in Astrophysics. I started out building computational models for astronomical data; today I design, build, and run data…">
 <meta property="og:url" content="https://oliveirara.github.io/cv/">
 <meta property="og:image" content="https://oliveirara.github.io/cv/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Renan Alves de Oliveira — AI &amp; Software Engineer | Production Data &amp; AI Systems | Ph.D. in Astrophysics">
+<meta property="og:image:alt" content="Renan Alves de Oliveira — AI &amp; Software Engineer | Machine Learning &amp; Data Engineering | Ph.D. in Astrophysics">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/cv/favicon.ico" sizes="48x48">
 <link rel="icon" href="/cv/favicon-32.png" type="image/png" sizes="32x32">
@@ -38,7 +38,7 @@
   "name": "Renan Alves de Oliveira",
   "url": "https://oliveirara.github.io/cv/",
   "email": "fisica.renan@gmail.com",
-  "jobTitle": "AI Developer Specialist",
+  "jobTitle": "AI Specialist",
   "worksFor": {
     "@type": "Organization",
     "name": "BemAgro S.A."
@@ -71,7 +71,7 @@
   <img class="photo" src="/assets/photo.webp" alt="Renan Alves de Oliveira" width="128" height="128">
   <div>
     <h1>Renan Alves de Oliveira</h1>
-    <p class="subtitle">AI &amp; Software Engineer | Production Data &amp; AI Systems | Ph.D. in Astrophysics</p>
+    <p class="subtitle">AI &amp; Software Engineer | Machine Learning &amp; Data Engineering | Ph.D. in Astrophysics</p>
     <ul class="contact"><li>Maringá, Paraná, Brazil</li><li><a href="mailto:fisica.renan@gmail.com">fisica.renan@gmail.com</a></li><li><a href="https://www.linkedin.com/in/oliveirara/">LinkedIn</a></li><li><a href="https://github.com/oliveirara">GitHub</a></li></ul>
   </div>
 </header>
@@ -82,20 +82,20 @@
 <main id="main">
 <section id="about" aria-labelledby="about-title">
 <h2 id="about-title">Summary</h2>
-<p>AI and Software Engineer with a Ph.D. in Astrophysics. I started out building computational models for astronomical data; today I design, build, and ship production data and AI systems on AWS, OCI, Azure, and GCP, from ETL/ELT pipelines and large-scale inference to computer vision models, multi-agent LLM systems, APIs, and web front ends. Recent work includes a satellite weed-mapping pipeline serving 1,100+ farms and fitness metrics shipped to millions of Samsung Galaxy Watch users. I work with everyone from engineers to C-level executives, and with Sales and Customer Success from scoping through deployment.</p>
+<p>AI and Software Engineer with a Ph.D. in Astrophysics. I started out building computational models for astronomical data; today I design, build, and run data and AI systems in production on AWS, OCI, Azure, and GCP, from ETL/ELT pipelines and large-scale inference to computer vision models, multi-agent LLM systems, APIs, and web front ends. Recent work includes a satellite weed-mapping pipeline serving 1,100+ farms and fitness metrics shipped to millions of Samsung Galaxy Watch users. I work with everyone from engineers to C-level executives, and with Sales and Customer Success from scoping through deployment.</p>
 </section>
 
 <section id="experience" aria-labelledby="experience-title">
 <h2 id="experience-title">Experience</h2>
 <article class="entry">
-  <div class="entry-head"><h3>AI Developer Specialist</h3><p class="date">Mar 2026 – Present</p></div>
+  <div class="entry-head"><h3>AI Specialist</h3><p class="date">Mar 2026 – Present</p></div>
   <p class="org">BemAgro S.A., Ribeirão Preto, SP (Remote)</p>
   <ul>
     <li>Built and operated the production satellite weed-mapping pipeline (Sentinel-2 ingestion from STAC catalogs, cloud masking, super-resolution, per-field weed-pressure maps) powering the client-facing product on ephemeral Oracle Cloud (OCI) VMs, serving 1,100+ farms across ~5,200 runs in a single production week (peak of 270 concurrent VMs) and 13,100+ successful runs.</li>
     <li>Developed the weed-mapping model, with multispectral bands and vegetation indices (NDVI, SAVI, EVI, among others) as features, from its first version (CNN) to its replacement by a fine-tuned Vision Transformer foundation model, validated against drone ground truth with cross-validation and bootstrap 95% CIs: +37% weed-patch IoU, −27% missed heavily infested fields, and nearly 2× more infested fields estimated with lower error.</li>
-    <li>Accelerated CPU inference 2.8× (bf16, ≤0.36 pp drift) with memory-budgeted processing to fit large farms on 8 GB VMs. Hardened reliability with automatic failover between satellite data providers and a structured retryable/non-retryable error taxonomy.</li>
+    <li>Accelerated CPU inference 2.8× (bf16, negligible change in outputs) with memory-bounded processing so that large farms fit on 8 GB VMs. Hardened reliability with automatic failover between satellite data providers and error handling that separates retryable from non-retryable failures.</li>
     <li>Implemented end-to-end run_id tracing across scheduler, VM, and pipeline with per-step latency and peak-RAM profiling; established a model registry with GitHub Actions model promotion workflows, MLflow tracking, and 770+ pytest tests, on infrastructure spanning OCI, Azure, and GCP.</li>
-    <li>Integrated the pipeline with the company's geospatial platform (FastAPI, Celery, PostgreSQL/PostGIS): scheduled acquisitions, ingestion APIs, and parallel bucket uploads with idempotent retries.</li>
+    <li>Integrated the pipeline with the company's geospatial platform (FastAPI, Celery, PostgreSQL/PostGIS): scheduled imagery acquisitions, ingestion APIs, and parallel bucket uploads with idempotent retries.</li>
     <li>Partnered with Sales, Customer Success, and external clients to define product and UI improvements; presented statistical model diagnostics and roadmaps directly to the CEO.</li>
     <li>Accelerated engineering delivery with AI coding tools (Claude Code, Codex, Antigravity, Kiro), backed by rigorous code review and automated testing.</li>
   </ul>
@@ -118,14 +118,14 @@
   <div class="role">
     <div class="entry-head"><h4>Project Leader</h4><p class="date">Sep 2023 – Dec 2024</p></div>
     <ul>
-      <li>Led end-to-end development of advanced fitness metrics for Samsung Galaxy Watch (VO2max/%VO2max, AT/AnT detection, HRmax estimation), coordinating a 12-person cross-functional team to ship features to millions of active users on schedule.</li>
+      <li>Led end-to-end development of advanced fitness metrics for Samsung Galaxy Watch (VO2max/%VO2max, aerobic/anaerobic threshold detection, HRmax estimation), coordinating a 12-person cross-functional team to ship features to millions of active users on schedule.</li>
       <li>Coordinated sensor data integration (heart rate, accelerometer, GPS) and algorithm validation with research teams.</li>
       <li>Co-inventor of a patent application (WO2026073326A1) for estimating calorie sources (carbohydrate, fat, protein), stamina, training load, and recovery time from smartwatch and body-composition (BIA) data, using ML models of respiratory exchange ratio and energy expenditure trained on metabolic-cart data from 532 participants.</li>
-      <li>Gave regular milestone and model-evolution presentations to internal clients and leadership, with technical and business documentation aligning R&amp;D progress with company goals.</li>
+      <li>Gave regular milestone and model-progress presentations to internal clients and leadership, with technical and business documentation aligning R&amp;D progress with company goals.</li>
     </ul>
   </div>
   <div class="role">
-    <div class="entry-head"><h4>Data Engineer Sr</h4><p class="date">Aug 2022 – Dec 2024</p></div>
+    <div class="entry-head"><h4>Senior Data Engineer</h4><p class="date">Aug 2022 – Dec 2024</p></div>
     <ul>
       <li>Built automated ETL pipelines (Python/Pandas, PostgreSQL) for processing time-series health metrics (HR, speed, VO2/VCO2), improving model training efficiency and reducing manual preprocessing time.</li>
       <li>Implemented an automated data quality and validation framework in CI/CD (GitHub Actions), reducing production data errors and ensuring cross-environment integrity.</li>
@@ -145,7 +145,7 @@
   </ul>
 </article>
 <article class="entry">
-  <div class="entry-head"><h3>Visiting Researcher (Ph.D. Sandwich, CAPES-PDSE)</h3><p class="date">Nov 2019 – Mar 2020</p></div>
+  <div class="entry-head"><h3>Visiting Ph.D. Researcher (CAPES-PDSE)</h3><p class="date">Nov 2019 – Mar 2020</p></div>
   <p class="org">Flatiron Institute, Center for Computational Astrophysics, New York, NY</p>
   <ul>
     <li>Developed a neural emulator (V-Net, PyTorch) that maps fast linear predictions to fully non-linear N-body simulations (Quijote), more accurate than state-of-the-art approximate methods (COLA) and generalizing to unseen cosmologies; accepted at the NeurIPS 2020 Machine Learning and the Physical Sciences workshop.</li>
@@ -165,7 +165,7 @@
   <div class="entry-head"><h3>Undergraduate Researcher</h3><p class="date">Mar 2011 – Feb 2016</p></div>
   <p class="org">Universidade Estadual de Londrina (UEL), Londrina, PR</p>
   <ul>
-    <li>Research projects in cosmology (unfunded 2011–2013; UEL scholarship 2015–2016): analytical solutions of the Friedmann equations, gravitational torsion, and CMB two-point correlation function and power spectrum.</li>
+    <li>Research projects in cosmology (volunteer 2011–2013; UEL scholarship 2015–2016): analytical solutions of the Friedmann equations, gravitational torsion, and CMB two-point correlation function and power spectrum.</li>
   </ul>
 </article>
 <article class="entry">

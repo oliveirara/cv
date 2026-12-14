@@ -1,6 +1,6 @@
 # Renan Alves de Oliveira
 
-*AI & Software Engineer | Production Data & AI Systems | Ph.D. in Astrophysics*
+*AI & Software Engineer | Machine Learning & Data Engineering | Ph.D. in Astrophysics*
 
 - **Location:** Maringá, Paraná, Brazil
 - **Email:** fisica.renan@gmail.com
@@ -11,19 +11,19 @@
 
 ## Summary
 
-AI and Software Engineer with a Ph.D. in Astrophysics. I started out building computational models for astronomical data; today I design, build, and ship production data and AI systems on AWS, OCI, Azure, and GCP, from ETL/ELT pipelines and large-scale inference to computer vision models, multi-agent LLM systems, APIs, and web front ends. Recent work includes a satellite weed-mapping pipeline serving 1,100+ farms and fitness metrics shipped to millions of Samsung Galaxy Watch users. I work with everyone from engineers to C-level executives, and with Sales and Customer Success from scoping through deployment.
+AI and Software Engineer with a Ph.D. in Astrophysics. I started out building computational models for astronomical data; today I design, build, and run data and AI systems in production on AWS, OCI, Azure, and GCP, from ETL/ELT pipelines and large-scale inference to computer vision models, multi-agent LLM systems, APIs, and web front ends. Recent work includes a satellite weed-mapping pipeline serving 1,100+ farms and fitness metrics shipped to millions of Samsung Galaxy Watch users. I work with everyone from engineers to C-level executives, and with Sales and Customer Success from scoping through deployment.
 
 ## Experience
 
-### AI Developer Specialist
+### AI Specialist
 BemAgro S.A., Ribeirão Preto, SP (Remote)  
 *Mar 2026 – Present*
 
 - Built and operated the production satellite weed-mapping pipeline (Sentinel-2 ingestion from STAC catalogs, cloud masking, super-resolution, per-field weed-pressure maps) powering the client-facing product on ephemeral Oracle Cloud (OCI) VMs, serving 1,100+ farms across ~5,200 runs in a single production week (peak of 270 concurrent VMs) and 13,100+ successful runs.
 - Developed the weed-mapping model, with multispectral bands and vegetation indices (NDVI, SAVI, EVI, among others) as features, from its first version (CNN) to its replacement by a fine-tuned Vision Transformer foundation model, validated against drone ground truth with cross-validation and bootstrap 95% CIs: +37% weed-patch IoU, −27% missed heavily infested fields, and nearly 2× more infested fields estimated with lower error.
-- Accelerated CPU inference 2.8× (bf16, ≤0.36 pp drift) with memory-budgeted processing to fit large farms on 8 GB VMs. Hardened reliability with automatic failover between satellite data providers and a structured retryable/non-retryable error taxonomy.
+- Accelerated CPU inference 2.8× (bf16, negligible change in outputs) with memory-bounded processing so that large farms fit on 8 GB VMs. Hardened reliability with automatic failover between satellite data providers and error handling that separates retryable from non-retryable failures.
 - Implemented end-to-end run_id tracing across scheduler, VM, and pipeline with per-step latency and peak-RAM profiling; established a model registry with GitHub Actions model promotion workflows, MLflow tracking, and 770+ pytest tests, on infrastructure spanning OCI, Azure, and GCP.
-- Integrated the pipeline with the company's geospatial platform (FastAPI, Celery, PostgreSQL/PostGIS): scheduled acquisitions, ingestion APIs, and parallel bucket uploads with idempotent retries.
+- Integrated the pipeline with the company's geospatial platform (FastAPI, Celery, PostgreSQL/PostGIS): scheduled imagery acquisitions, ingestion APIs, and parallel bucket uploads with idempotent retries.
 - Partnered with Sales, Customer Success, and external clients to define product and UI improvements; presented statistical model diagnostics and roadmaps directly to the CEO.
 - Accelerated engineering delivery with AI coding tools (Claude Code, Codex, Antigravity, Kiro), backed by rigorous code review and automated testing.
 
@@ -44,12 +44,12 @@ Campinas, SP
 
 **Project Leader** (Sep 2023 – Dec 2024)
 
-- Led end-to-end development of advanced fitness metrics for Samsung Galaxy Watch (VO2max/%VO2max, AT/AnT detection, HRmax estimation), coordinating a 12-person cross-functional team to ship features to millions of active users on schedule.
+- Led end-to-end development of advanced fitness metrics for Samsung Galaxy Watch (VO2max/%VO2max, aerobic/anaerobic threshold detection, HRmax estimation), coordinating a 12-person cross-functional team to ship features to millions of active users on schedule.
 - Coordinated sensor data integration (heart rate, accelerometer, GPS) and algorithm validation with research teams.
 - Co-inventor of a patent application (WO2026073326A1) for estimating calorie sources (carbohydrate, fat, protein), stamina, training load, and recovery time from smartwatch and body-composition (BIA) data, using ML models of respiratory exchange ratio and energy expenditure trained on metabolic-cart data from 532 participants.
-- Gave regular milestone and model-evolution presentations to internal clients and leadership, with technical and business documentation aligning R&D progress with company goals.
+- Gave regular milestone and model-progress presentations to internal clients and leadership, with technical and business documentation aligning R&D progress with company goals.
 
-**Data Engineer Sr** (Aug 2022 – Dec 2024)
+**Senior Data Engineer** (Aug 2022 – Dec 2024)
 
 - Built automated ETL pipelines (Python/Pandas, PostgreSQL) for processing time-series health metrics (HR, speed, VO2/VCO2), improving model training efficiency and reducing manual preprocessing time.
 - Implemented an automated data quality and validation framework in CI/CD (GitHub Actions), reducing production data errors and ensuring cross-environment integrity.
@@ -65,7 +65,7 @@ Universidade Federal do Espírito Santo (UFES) & CBPF, Vitória, ES
 - Generated image cutouts for the catalog in seven wide-field surveys (CFHTLenS, CS82, RCSLenS, KiDS, HSC, DES, DESI Legacy).
 - Administered the research group's HPC cluster on Enterprise Linux (CentOS) from 2019; optimized computational workflows with Cython, Numba, and parallelization, and mentored students in Python and Unix/Shell.
 
-### Visiting Researcher (Ph.D. Sandwich, CAPES-PDSE)
+### Visiting Ph.D. Researcher (CAPES-PDSE)
 Flatiron Institute, Center for Computational Astrophysics, New York, NY  
 *Nov 2019 – Mar 2020*
 
@@ -84,7 +84,7 @@ Universidade Estadual de Londrina (UEL), Londrina, PR
 Universidade Estadual de Londrina (UEL), Londrina, PR  
 *Mar 2011 – Feb 2016*
 
-- Research projects in cosmology (unfunded 2011–2013; UEL scholarship 2015–2016): analytical solutions of the Friedmann equations, gravitational torsion, and CMB two-point correlation function and power spectrum.
+- Research projects in cosmology (volunteer 2011–2013; UEL scholarship 2015–2016): analytical solutions of the Friedmann equations, gravitational torsion, and CMB two-point correlation function and power spectrum.
 
 ### Junior Researcher (Summer Intern)
 Hydrologic Research Center, Del Mar, CA  
@@ -98,7 +98,7 @@ Hydrologic Research Center, Del Mar, CA
 Universidade Federal do Espírito Santo (UFES), Vitória, ES  
 *Aug 2018 – Apr 2024*
 
-- Thesis: *Probing Cosmology with an Eye on Rubin: from Strong Lensing to the Large-Scale Structure of the Universe*. Advisor: Martín Makler; co-advisor: Shirley Ho (Flatiron Institute). CAPES scholarship, with a CAPES-PDSE sandwich period at the Flatiron Institute.
+- Thesis: *Probing Cosmology with an Eye on Rubin: from Strong Lensing to the Large-Scale Structure of the Universe*. Advisor: Martín Makler; co-advisor: Shirley Ho (Flatiron Institute). CAPES scholarship, with a CAPES-PDSE research stay at the Flatiron Institute.
 
 ### M.Sc. in Physics
 Universidade Estadual de Londrina (UEL), Londrina, PR  
@@ -180,7 +180,7 @@ Universidade Estadual de Londrina (UEL), Londrina, PR
 
 - CAPES Ph.D. Scholarship, UFES (2018 – 2022)
 - Programa Centelha ES (FAPES/FINEP): startup proposal selected for funding (2020)
-- CAPES-PDSE Sandwich Doctorate Fellowship, Flatiron Institute (New York) (2019 – 2020)
+- CAPES-PDSE Visiting Doctoral Fellowship, Flatiron Institute (New York) (2019 – 2020)
 - CAPES M.Sc. Scholarship, UEL (2016 – 2018)
 - Undergraduate research scholarship, UEL (2015 – 2016)
 - “Semester at CSU San Marcos” certificate, American Culture and Language Institute, CSUSM (2014)
